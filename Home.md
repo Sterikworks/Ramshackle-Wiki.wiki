@@ -1,1 +1,1 @@
-Welcome to the Ramshackle-Wiki wiki!
+Welcome to the Ramshackle wiki!
