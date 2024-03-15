@@ -14,4 +14,3 @@
 
 ## **Development**
 * **[[Contribution Guide]]**
-* **[[Environment Setup]]**
