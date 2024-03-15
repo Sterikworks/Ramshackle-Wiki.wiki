@@ -23,3 +23,19 @@
 - Hit the 'Stage' button on the bottom right of menu
 - Wait for it to start the encounter
 - This will send you into a random encounter (creates and runs a local server momentarily)
+
+**Designing New Vessel** (not a building tutorial)
+- Navigate to a empty build slot on bottom of screen
+- Hit 'New Build'
+- This will take you to designer where you can start building
+- Place a seat down as the first thing (should be hotbar slot 1 by default)
+- Explore parts in 'Parts' tab next to hotbar
+- Assign parts to hotbar by pressing (+) symbole on the part icon
+- Build vessel, make sure everything is connected to seat in some way.
+- Save at anytime using the floppy disk Icon on the left side of screen.
+- Return to Hub screen and your new build should be in its build slot.
+- These build slots are linked to each 'Scenario' save and will not show up in a new scenario or when joining a multiplayer lobby.
+- To export a vessel select the hamburger icon on the respective build slot
+- This should give you some option for this build slot
+- Select 'Export' and follow Instructions
+- You should then be able to import the vessel into any scenario or multiplayer lobby.
