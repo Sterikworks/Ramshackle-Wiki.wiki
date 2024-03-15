@@ -1,9 +1,10 @@
 # **Main**
 * **[[Home]]**
-* **[[New Player Quickstart]]**
+
 * **[[FAQ]]**
 
 ## **Setup**
+* **[[New Player Quickstart]]**
 * **[[Important Keybindings]]**
 
 
