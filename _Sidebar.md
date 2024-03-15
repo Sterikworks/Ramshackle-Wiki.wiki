@@ -4,7 +4,7 @@
 * **[[FAQ]]**
 
 ## **Setup**
-* **[[New Player Quickstart]]**
+* **[[Quickstart Guide]]**
 * **[[Important Keybindings]]**
 
 
