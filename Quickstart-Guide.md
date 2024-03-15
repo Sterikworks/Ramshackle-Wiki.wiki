@@ -7,3 +7,19 @@
 - Download game through Launcher (required if you want to play Multiplayer, and to get auto-updates)
 - OR
 - Download game via .zip file (Only Single Player is available with this version)
+
+**Starting New Game**
+- From main menu select 'Singleplayer'
+- Then select 'New Scenario'
+- Enter a save name and adjust settings to liking (defaults are fine for just starting out)
+- Hit Start!
+
+**Deploying Into Battle**
+- Select one of the starter vessels on the bottom of screen
+- You can test it by hitting 'Test Drive'
+- When you are ready select 'Deploy' on top of screen
+- Then Select 'Skirmish'
+- You will be presented with some starting missions, select one that is the SAME or higher then your vessel 'Battle Tier'
+- Hit the 'Stage' button on the bottom right of menu
+- Wait for it to start the encounter
+- This will send you into a random encounter (creates and runs a local server momentarily)
