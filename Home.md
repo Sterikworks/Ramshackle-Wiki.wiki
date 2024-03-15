@@ -1,7 +1,6 @@
-Welcome to the Ramshackle wiki!
-
 ![logo](https://github.com/Sterikworks/Ramshackle-Wiki/assets/9995919/ba4af9ee-221f-4f4c-ac8b-e5904db5ead6)
 
+Welcome to the Ramshackle wiki!
 
 This will be the one-stop shop for any and all info about the Game.
 
