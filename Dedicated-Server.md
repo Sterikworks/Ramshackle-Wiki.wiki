@@ -4,7 +4,7 @@
 # First Time Setup
 - Launch game normally
 - Create a new Scenario for your server
-- Set 'Max Connected Players' accordingly 
+- Set 'Max Connected Players' accordingly
  ![image](https://github.com/Sterikworks/Ramshackle-Wiki/assets/9995919/35a9a555-68cf-4a27-88fe-a033eb0e83e4)
 - Set 'Max Congruent Battles' to 1 or 2 (This set how many battles can run at the same time)
 - Set 'Max Battle Size' to 8-12 (How many players can be in the same battle, Limited by system performance)
