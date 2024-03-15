@@ -7,7 +7,7 @@
 * **[[Dedicated Server]]**
 
 ## **Designer Guides**
-###[Beginner]
+### [Beginner]
 * **[[The Basics]]**
 * **[[Powertrain]]**
 * **[[Wheels]]**
