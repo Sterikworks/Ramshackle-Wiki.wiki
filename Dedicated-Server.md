@@ -14,4 +14,15 @@
 - Run it and the server will start in a console window, It will use the last Scenario you loaded into
 ![image](https://github.com/Sterikworks/Ramshackle-Wiki/assets/9995919/2a7741d7-21d2-412a-8477-1d2ec7bdaf71)
 
+# Connecting
+- After a bit, if everything is working correctly you should see your Scenario on the Multiplayer Server List with a status box filled GREEN
+- If there is an issue it wont show up at all or the box will be filled RED
+- Connect to the Scenario via the Server List and **NOT** via the single player menu
 
+# Relaunching
+- Just make sure that your server Scenario was the last single player Scenario loaded in-game
+- And relaunch the start_lobby.bat
+- 
+
+# Adding Custom AI vessels
+- 
