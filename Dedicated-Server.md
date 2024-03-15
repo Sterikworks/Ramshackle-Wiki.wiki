@@ -31,4 +31,4 @@
 - ^CampaignVessels
 - Copy over any .STERIK vessel files you like
 - Relaunch Server **OR** type into chat from connected server: //ReloadVessels=1 
-![image](https://github.com/Sterikworks/Ramshackle-Wiki/assets/9995919/e6ab3f99-5a81-422c-b504-0a2dec76a4f4)
+[image](https://github.com/Sterikworks/Ramshackle-Wiki/assets/9995919/e6ab3f99-5a81-422c-b504-0a2dec76a4f4)
