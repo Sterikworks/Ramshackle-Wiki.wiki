@@ -1,4 +1,0 @@
-- From main menu select 'Singleplayer'
-- Then select 'New Scenario'
-- Enter a save name and adjust settings to liking (defaults are fine for just starting out)
-- Hit Start!
