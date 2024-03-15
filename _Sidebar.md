@@ -4,7 +4,7 @@
 
 ## **Setup**
 * **[[Quickstart Guide]]**
-* **[[Starting Dedicated Server]]**
+* **[[Dedicated Servers]]**
 
 ## **Other Links**
 * **[Discord](https://discord.gg/4QZBNdcsnT)**
