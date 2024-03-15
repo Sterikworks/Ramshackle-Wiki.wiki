@@ -1,10 +1,12 @@
-**Starting New Game**
+Starting New Game
+
 - From main menu select 'Singleplayer'
 - Then select 'New Scenario'
 - Enter a save name and adjust settings to liking (defaults are fine for just starting out)
 - Hit Start!
 
-**Deploying Into Battle**
+Deploying Into Battle
+
 - Select one of the starter vessels on the bottom of screen
 - You can test it by hitting 'Test Drive'
 - When you are ready select 'Deploy' on top of screen
@@ -14,7 +16,8 @@
 - Wait for it to start the encounter
 - This will send you into a random encounter (creates and runs a local server momentarily)
 
-**Designing New Vessel** (not a building tutorial)
+Designing New Vessel
+
 - Navigate to a empty build slot on bottom of screen
 - Hit 'New Build'
 - This will take you to designer where you can start building
@@ -30,7 +33,8 @@
 - Select 'Export' and follow Instructions
 - You should then be able to import the vessel into any scenario or multiplayer lobby.
 
-**Controls**
+Controls
+
 - Most game controls can be found in 'Settings' >> 'Controls'
 - Settings can be accessed from main menu or in the Hub by selecting the 'Menu' button on the top right of screen
 - Vessel Inputs are found in the Vessel Designer; the 'Vessel Controls' Button on the top right of screen. Or by pressing 'U'
