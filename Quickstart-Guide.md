@@ -45,6 +45,6 @@
 
 # Settings/Controls
 
-- Most game controls can be found in 'Settings' >> 'Controls'
 - Settings can be accessed from main menu or in the Hub by selecting the 'Menu' button on the top right of screen
+- Most game controls can be found in 'Settings' >> 'Controls'
 - Vessel Inputs are found in the Vessel Designer; the 'Vessel Controls' Button on the top right of screen. Or by pressing 'U'
