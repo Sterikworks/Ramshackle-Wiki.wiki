@@ -12,5 +12,6 @@
 - Navigate to the game install directory
 - There you should find a start_lobby.bat
 - Run it and the server will start in a console window, It will use the last Scenario you loaded into
-![image](https://github.com/Sterikworks/Ramshackle-Wiki/assets/9995919/16bdc59f-a582-4db4-ac31-86a236ed7a2e)
+![image](https://github.com/Sterikworks/Ramshackle-Wiki/assets/9995919/2a7741d7-21d2-412a-8477-1d2ec7bdaf71)
+
 
