@@ -1,4 +1,4 @@
--- Download Instructions
+**Download Instructions**
 - Download the itch launcher https://itch.io/app
 - Link/create account
 - Acquire Game Key
