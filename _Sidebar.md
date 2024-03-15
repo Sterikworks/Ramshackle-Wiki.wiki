@@ -15,12 +15,16 @@
 * **[[Tracks]]**
 * **[[Input Mixing]]**
 * **[[Basic Weapons]]**
+* **[[Painting]]**
 ### [Intermediate]
 * **[[Turrets]]**
 * **[[Elevation Drives]]**
 * **[[Crew]]**
 * **[[Advanced Weapons]]**
 * **[[Armor Layouts]]**
+### [Intermediate]
+* **[[Custom Vessel Controls]]**
+* **[[Damage Analyzer]]**
 ## **Other Links**
 * **[Discord](https://discord.gg/4QZBNdcsnT)**
 
