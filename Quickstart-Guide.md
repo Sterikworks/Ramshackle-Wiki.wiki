@@ -38,3 +38,8 @@
 - This should give you some option for this build slot
 - Select 'Export' and follow Instructions
 - You should then be able to import the vessel into any scenario or multiplayer lobby.
+
+**Controls**
+- Most game controls can be found in 'Settings' >> 'Controls'
+- Settings can be accessed from main menu or in the Hub by selecting the 'Menu' button on the top right of screen
+- Vessel Inputs are found in the Vessel Designer; the 'Vessel Controls' Button on the top right of screen. Or by pressing 'U'
