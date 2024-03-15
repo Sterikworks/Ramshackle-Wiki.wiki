@@ -5,7 +5,7 @@
 
 ## **Setup**
 * **[[Quickstart Guide]]**
-* **[[Downlaod Instructions]]**
+* **[[Download Instructions]]**
 * **[[Important Keybindings]]**
 
 
