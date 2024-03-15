@@ -19,7 +19,7 @@
 - You can test it by hitting 'Test Drive'
 - When you are ready select 'Deploy' on top of screen
 - Then Select 'Skirmish'
-- You will be presented with some starting missions, select one that is the SAME or higher then your vessel 'Battle Tier'
+- You will be presented with some starting missions, select one that has the SAME or higher 'Battle Tier' as your selected Vessel
 - Hit the 'Stage' button on the bottom right of menu
 - Wait for it to start the encounter
 - This will send you into a random encounter (creates and runs a local server momentarily)
