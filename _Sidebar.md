@@ -22,7 +22,7 @@
 * **[[Crew]]**
 * **[[Advanced Weapons]]**
 * **[[Armor Layouts]]**
-### [Intermediate]
+### [Advanced]
 * **[[Custom Vessel Controls]]**
 * **[[Damage Analyzer]]**
 ## **Other Links**
