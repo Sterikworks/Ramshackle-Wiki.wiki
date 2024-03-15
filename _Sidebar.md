@@ -13,9 +13,14 @@
 * **[[Powertrain]]**
 * **[[Wheels]]**
 * **[[Tracks]]**
+* **[[Input Mixing]]**
+* **[[Basic Weapons]]**
 ### [Intermediate]
-* **[[Custom Vessel Controls]]**
-
+* **[[Turrets]]**
+* **[[Elevation Drives]]**
+* **[[Crew]]**
+* **[[Advanced Weapons]]**
+* **[[Armor Layouts]]**
 ## **Other Links**
 * **[Discord](https://discord.gg/4QZBNdcsnT)**
 
