@@ -22,6 +22,7 @@
 - When you are ready select 'Deploy' on top of screen
 - Then Select 'Skirmish'
 - You will be presented with some starting missions, select one that has the SAME or higher 'Battle Tier' as your selected Vessel
+> ![image](https://github.com/Sterikworks/Ramshackle-Wiki/assets/9995919/d5783d5d-379c-412a-9e8a-546b49213953)
 - Hit the 'Stage' button on the bottom right of menu
 - Wait for it to start the encounter
 - This will send you into a random encounter (creates and runs a local server momentarily)
