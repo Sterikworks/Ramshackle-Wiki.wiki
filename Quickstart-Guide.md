@@ -30,8 +30,7 @@
 
 - Navigate to a empty build slot on bottom of screen
 - Hit 'New Build'
- ![image](https://github.com/Sterikworks/Ramshackle-Wiki/assets/9995919/13553532-0dbf-409b-8680-6f7798765f3f)
-
+- ![image](https://github.com/Sterikworks/Ramshackle-Wiki/assets/9995919/13553532-0dbf-409b-8680-6f7798765f3f)
 - This will take you to designer where you can start building
 - Place a seat down as the first thing (should be hotbar slot 1 by default)
 - Explore parts in 'Parts' tab next to hotbar
@@ -39,6 +38,9 @@
 - Build vessel, make sure everything is connected to seat in some way.
 - Save at anytime using the floppy disk Icon on the left side of screen.
 - Return to Hub screen and your new build should be in its build slot.
+- Save the slot via the floppy disk Icon on the bottom left. Should be heighted Blue if the vessel is not saved.
+![image](https://github.com/Sterikworks/Ramshackle-Wiki/assets/9995919/e657a229-869c-4bb1-9d7a-3b003af082a2)
+
 - These build slots are linked to each 'Scenario' save and will not show up in a new scenario or when joining a multiplayer lobby.
 - To export a vessel select the hamburger icon on the respective build slot
 - This should give you some option for this build slot
