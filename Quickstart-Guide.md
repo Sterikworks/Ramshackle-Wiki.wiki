@@ -42,8 +42,8 @@
 > ![image](https://github.com/Sterikworks/Ramshackle-Wiki/assets/9995919/e657a229-869c-4bb1-9d7a-3b003af082a2)
 - These build slots are linked to each 'Scenario' save and will not show up in a new scenario or when joining a multiplayer lobby.
 - To export a vessel select the hamburger icon on the respective build slot
-> ![image](https://github.com/Sterikworks/Ramshackle-Wiki/assets/9995919/0d48804c-248c-4c62-aff4-39eeeeadd2c5)
-- This should give you some option for this build slot
+> ![image](https://github.com/Sterikworks/Ramshackle-Wiki/assets/9995919/954b1b33-cf09-446b-b72e-e50c9e4d9ece)
+- This should give you some options for this build slot
 - Select 'Export' and follow Instructions
 - You should then be able to import the vessel into any scenario or multiplayer lobby.
 
