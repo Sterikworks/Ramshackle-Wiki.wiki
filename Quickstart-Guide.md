@@ -24,6 +24,7 @@
 - You will be presented with some starting missions, select one that has the SAME or higher 'Battle Tier' as your selected Vessel
 > ![image](https://github.com/Sterikworks/Ramshackle-Wiki/assets/9995919/f8527d0a-8f59-4250-baf4-04d6c16ceafe)
 - Hit the 'Stage' button on the bottom right of menu
+> ![image](https://github.com/Sterikworks/Ramshackle-Wiki/assets/9995919/72d88c3e-015e-4534-bcc7-79599d6a45da)
 - Wait for it to start the encounter
 - This will send you into a random encounter (creates and runs a local server momentarily)
 
