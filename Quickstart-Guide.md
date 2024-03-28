@@ -52,5 +52,6 @@
 # Settings/Controls
 
 - Settings can be accessed from main menu or in the Hub by selecting the 'Menu' button on the top right of screen
+> ![image](https://github.com/Sterikworks/Ramshackle-Wiki/assets/9995919/38ed9071-d09d-4f6b-9c75-71b7cf3d2672)
 - Most game controls can be found in 'Settings' >> 'Controls'
 - Vessel Inputs are found in the Vessel Designer; the 'Vessel Controls' Button on the top right of screen. Or by pressing 'U'
