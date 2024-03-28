@@ -30,9 +30,7 @@
 
 - Navigate to a empty build slot on bottom of screen
 - Hit 'New Build'
-
-***
-![image](https://github.com/Sterikworks/Ramshackle-Wiki/assets/9995919/13553532-0dbf-409b-8680-6f7798765f3f)
+> ![image](https://github.com/Sterikworks/Ramshackle-Wiki/assets/9995919/13553532-0dbf-409b-8680-6f7798765f3f)
 
 - This will take you to designer where you can start building
 - Place a seat down as the first thing (should be hotbar slot 1 by default)
