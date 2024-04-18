@@ -20,6 +20,8 @@
 * **[[Turrets]]**
 * **[[Elevation Drives]]**
 * **[[Crew]]**
+* **[[Ballistic Computers]]**
+* **[[Weapon Grouping]]**
 * **[[Advanced Weapons]]**
 * **[[Armor Layouts]]**
 ### [Advanced]
