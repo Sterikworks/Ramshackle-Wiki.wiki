@@ -57,5 +57,11 @@ View all designer controls in Settings>>Controls>>Builder
 - Change position snapping distance using [Up Arrow, Down Arrow]
 - Change rotation snapping angle using [Right Arrow, Left Arrow]
 - Pressing [G] on selected parts will toggle Vertex-Edit when combatable
+- [U] Opens vessel inputs menu
+- [I] Opens parts menu
+- [H] Hides selected parts, [Ctrl+H] Unhides all parts
+- [Ctrl+Z] Reverts last edit
+
+
 
 
