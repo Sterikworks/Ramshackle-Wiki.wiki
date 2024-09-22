@@ -68,7 +68,3 @@ You can view all designer controls in **Settings > Controls > Builder**.
 - **Parts Menu**: Press [I] to open the parts menu.
 - **Hide/Unhide Parts**: Press [H] to hide selected parts; [Ctrl+H] to unhide all parts.
 - **Undo Last Edit**: Press [Ctrl+Z] to revert the last edit.
-
---- 
-
-This revision is more structured and easier to follow, making the information clearer and more readable.
