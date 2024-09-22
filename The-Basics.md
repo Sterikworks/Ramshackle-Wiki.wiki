@@ -39,4 +39,7 @@ Figure A1:
 > - Revert to last Slot Save (independent from reverting [ctrl+z])
 > - Share Slot with Server
 
+# Basic Controls
+
+
 
