@@ -40,6 +40,8 @@ Figure A1:
 > - Share Slot with Server
 
 # Basic Controls
-
+- Move around the build space using [W,A,S,D,Q,E]
+- Increase move speed using [Space]
+- 
 
 
