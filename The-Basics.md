@@ -11,11 +11,11 @@ Figure A1:
 6. Designer Tools/Modes
 > - Copy Selected Parts
 > - Toggle Mirror
-> Mirror Offset
-> Hide/Unhide Selected Parts
-> Toggle Snap-point Mode
-> Rotation Snap Distance
-> Position Snap Distance
+> - Mirror Offset
+> - Hide/Unhide Selected Parts
+> - Toggle Snap-point Mode
+> - Rotation Snap Distance
+> - Position Snap Distance
 7. Designer Prompts Area
 8. Vessel Stats/Limits
 9. Vessel Saving
