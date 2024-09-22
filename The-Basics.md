@@ -70,4 +70,4 @@ You can view all designer controls in **Settings > Controls > Designer**.
 - **Undo Last Edit**: Press [Ctrl+Z] to revert the last edit.
 
 # Next Steps
-Procced to *[First Design]* to get started building your first vessel.
+Procced to * **[[First Design]]** to get started building your first vessel.
