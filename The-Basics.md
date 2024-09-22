@@ -9,7 +9,7 @@ Figure A1:
 4. Selected/Highlighted part info
 5. Selected Part Configurable Settings & Inputs
 6. Designer Tools/Modes
- a. Copy Selected Parts
+ a. Copy Selected Parts\n
  b. Toggle Mirror
  c. Mirror Offset
  d. Hide/Unhide Selected Parts
