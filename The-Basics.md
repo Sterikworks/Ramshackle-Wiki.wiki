@@ -16,5 +16,8 @@ Figure A1:
  - Toggle Snap-point Mode
  - Rotation Snap Distance
  - Position Snap Distance
+7. Designer Prompts Area
+8. Vessel Stats/Limits
+9. Vessel Saving
 
 
