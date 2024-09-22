@@ -9,13 +9,13 @@ Figure A1:
 4. Selected/Highlighted part info
 5. Selected Part Configurable Settings & Inputs
 6. Designer Tools/Modes
- - Copy Selected Parts
- - Toggle Mirror
- - Mirror Offset
- - Hide/Unhide Selected Parts
- - Toggle Snap-point Mode
- - Rotation Snap Distance
- - Position Snap Distance
+ a. Copy Selected Parts
+ b. Toggle Mirror
+ c. Mirror Offset
+ d. Hide/Unhide Selected Parts
+ e. Toggle Snap-point Mode
+ f. Rotation Snap Distance
+ j. Position Snap Distance
 7. Designer Prompts Area
 8. Vessel Stats/Limits
 9. Vessel Saving
