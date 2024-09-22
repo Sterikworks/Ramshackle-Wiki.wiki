@@ -27,9 +27,9 @@ Figure A1:
 > - Vessel Hull Durability
 > - Part Count
 > - Vessel Detectability
-> - Module CPU cap
-> - Structure CPU cap
-> - Decor CPU cap
+> - Module CPU Cap
+> - Structure CPU Cap
+> - Decor CPU Cap
 
 9. Vessel Saving
 
