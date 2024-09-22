@@ -5,18 +5,18 @@
 
 ### Interface Elements:
 
-1. **Crosshair & Placement Coordinates**
-2. **Vessel Part Selection Filtering Options**  
+0. **Crosshair & Placement Coordinates**
+1. **Vessel Part Selection Filtering Options**  
    *(Left to Right)*  
    - Select by Part Type  
    - Select by Part Name  
    - Select by User-Defined Layers  
    - Select by Paint ID
-3. **Hot-bar**
-4. **Configure Vessel Inputs**
-5. **Selected/Highlighted Part Info**
-6. **Selected Part Configurable Settings & Inputs**
-7. **Designer Tools/Modes**  
+2. **Hot-bar**
+3. **Configure Vessel Inputs**
+4. **Selected/Highlighted Part Info**
+5. **Selected Part Configurable Settings & Inputs**
+6. **Designer Tools/Modes**  
    *(Left to Right)*  
    - Copy Selected Parts  
    - Toggle Mirror  
@@ -25,8 +25,8 @@
    - Toggle Snap-point Mode  
    - Rotation Snap Distance  
    - Position Snap Distance
-8. **Designer Prompts Area**
-9. **Vessel Stats/Limits**  
+7. **Designer Prompts Area**
+8. **Vessel Stats/Limits**  
    *(Left to Right)*  
    - Target Production Cost (LP)  
    - Total Mass / Wheel Tonnage  
@@ -36,7 +36,7 @@
    - Module CPU Cap  
    - Structure CPU Cap  
    - Decor CPU Cap
-10. **Vessel Saving**  
+9. **Vessel Saving**  
     *(Top to Bottom)*  
     - Save to Build Slot  
     - Revert to Last Slot Save (independent from [Ctrl+Z])  
