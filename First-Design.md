@@ -1,4 +1,4 @@
-# 1. Place a Cockpit
+# Place a Cockpit
 ![image](https://github.com/user-attachments/assets/acd6aa76-edc4-4b50-907e-21ede36c9266)
 
 ^^ Select a cockpit from hot-bar, Should be slot [1] by default.  
