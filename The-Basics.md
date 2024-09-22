@@ -43,6 +43,16 @@ Figure A1:
 View all designer controls in Settings>>Controls>>Builder
 - Move around the build space using [W,A,S,D,Q,E]
 - Increase move speed using [Space]
+- Toggle freelook using [RMB]
+- Select part in hot-bar to enter placing mode
+- Scroll to move build plane towards or away from camera
+- Hold [RMB] will now Orbit the camera around build cursor
+- Use [MMB] to position build plane onto existing parts via camera cursor
+- Hold [L-Shift] disables snapping
+- Mirror is toggled using [M]
+- Place part using [LMB]
+- Cycle Snap-Point mode using [P]
 - 
+
 
 
