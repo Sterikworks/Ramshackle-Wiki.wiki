@@ -4,6 +4,7 @@ Figure A1:
 
 0. Crosshair & Placement Coordinates 
 1. Vessel part selection filtering options
+> [Left to Right]
 > - Select by Part Type
 > - Select by Part Name
 > - Select by User Defined Layers
@@ -13,6 +14,7 @@ Figure A1:
 4. Selected/Highlighted part info
 5. Selected Part Configurable Settings & Inputs
 6. Designer Tools/Modes
+> [Left to Right]
 > - Copy Selected Parts
 > - Toggle Mirror
 > - Mirror Offset
@@ -22,6 +24,7 @@ Figure A1:
 > - Position Snap Distance
 7. Designer Prompts Area
 8. Vessel Stats/Limits
+> [Left to Right]
 > - Target Production Cost (LP)
 > - Total Mass // Wheel Tonnage
 > - Vessel Hull Durability
@@ -32,5 +35,9 @@ Figure A1:
 > - Decor CPU Cap
 
 9. Vessel Saving
+> [Top to Bottom]
+- Save to Build Slot
+- Revert to last Slot Save (independent from reverting [ctrl+z])
+- Share Slot with Server
 
 
