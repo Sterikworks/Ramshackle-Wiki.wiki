@@ -36,8 +36,8 @@ Figure A1:
 
 9. Vessel Saving
 > [Top to Bottom]
-- Save to Build Slot
-- Revert to last Slot Save (independent from reverting [ctrl+z])
-- Share Slot with Server
+> - Save to Build Slot
+> - Revert to last Slot Save (independent from reverting [ctrl+z])
+> - Share Slot with Server
 
 
