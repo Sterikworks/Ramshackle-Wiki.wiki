@@ -33,7 +33,6 @@ Figure A1:
 > - Module CPU Cap
 > - Structure CPU Cap
 > - Decor CPU Cap
-
 9. Vessel Saving
 > [Top to Bottom]
 > - Save to Build Slot
