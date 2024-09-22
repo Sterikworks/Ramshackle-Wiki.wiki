@@ -46,7 +46,7 @@
 
 # Basic Controls
 
-You can view all designer controls in **Settings > Controls > Builder**.
+You can view all designer controls in **Settings > Controls > Designer**.
 
 - **Movement**: Use [W], [A], [S], [D], [Q], [E] to move around the build space.  
 - **Increase Speed**: Hold [Space] to increase movement speed.
