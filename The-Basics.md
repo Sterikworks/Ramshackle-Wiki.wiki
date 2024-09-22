@@ -38,9 +38,9 @@
    - Decor CPU Cap
 10. **Vessel Saving**  
     *(Top to Bottom)*  
-   - Save to Build Slot  
-   - Revert to Last Slot Save (independent from [Ctrl+Z])  
-   - Share Slot with Server
+    - Save to Build Slot  
+    - Revert to Last Slot Save (independent from [Ctrl+Z])  
+    - Share Slot with Server
 
 ---
 
