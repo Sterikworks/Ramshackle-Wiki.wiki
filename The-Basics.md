@@ -40,6 +40,7 @@ Figure A1:
 > - Share Slot with Server
 
 # Basic Controls
+View all designer controls in Settings>>Controls>>Builder
 - Move around the build space using [W,A,S,D,Q,E]
 - Increase move speed using [Space]
 - 
