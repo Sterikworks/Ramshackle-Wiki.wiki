@@ -9,6 +9,7 @@
 ## **Designer Guides**
 ### [Beginner]
 * **[[The Basics]]**
+* **[[First Design]]**
 * **[[Chassis]]**
 * **[[Powertrain]]**
 * **[[Wheels]]**
