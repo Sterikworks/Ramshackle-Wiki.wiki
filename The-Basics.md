@@ -4,8 +4,17 @@ Figure A1:
 
 0. Crosshair & Placement Coordinates 
 1. Vessel part selection filtering options
-2. Hotbar
+2. Hot-bar
 3. Configure Vessel Inputs
 4. Selected/Highlighted part info
 5. Selected Part Configurable Settings & Inputs
-6. 
+6. Designer Tools/Modes
+ - Copy Selected Parts
+ - Toggle Mirror
+ - Mirror Offset
+ - Hide/Unhide Selected Parts
+ - Toggle Snap-point Mode
+ - Rotation Snap Distance
+ - Position Snap Distance
+
+
