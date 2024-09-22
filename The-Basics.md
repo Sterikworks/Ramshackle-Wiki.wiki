@@ -68,3 +68,6 @@ You can view all designer controls in **Settings > Controls > Designer**.
 - **Parts Menu**: Press [I] to open the parts menu.
 - **Hide/Unhide Parts**: Press [H] to hide selected parts; [Ctrl+H] to unhide all parts.
 - **Undo Last Edit**: Press [Ctrl+Z] to revert the last edit.
+
+# Next Steps
+Procced to *[First Design]* to get started building your first vessel.
