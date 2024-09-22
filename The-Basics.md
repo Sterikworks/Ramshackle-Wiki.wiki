@@ -1,7 +1,3 @@
-Here’s a more structured and cleaner version of the content for your GitHub wiki:
-
----
-
 # User Interface
 
 ### Figure A1:  
