@@ -48,11 +48,14 @@ View all designer controls in Settings>>Controls>>Builder
 - Scroll to move build plane towards or away from camera
 - Hold [RMB] will now Orbit the camera around build cursor
 - Use [MMB] to position build plane onto existing parts via camera cursor
-- Hold [L-Shift] disables snapping
+- Hold [L-Shift] to disable snapping
 - Mirror is toggled using [M]
 - Place part using [LMB]
 - Cycle Snap-Point mode using [P]
-- 
-
+- Select placed parts with [LMB] to edit them
+- Change part transformation edit mode between Position & Rotation using [Tab]
+- Change position snapping distance using [Up Arrow, Down Arrow]
+- Change rotation snapping angle using [Right Arrow, Left Arrow]
+- Pressing [G] on selected parts will toggle Vertex-Edit when combatable
 
 
