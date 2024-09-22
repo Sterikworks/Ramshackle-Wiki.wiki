@@ -1,1 +1,1 @@
-.
+Discord: https://discord.gg/QzqT4JJ
