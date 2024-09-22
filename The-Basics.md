@@ -9,8 +9,8 @@ Figure A1:
 4. Selected/Highlighted part info
 5. Selected Part Configurable Settings & Inputs
 6. Designer Tools/Modes
-> Copy Selected Parts
-> Toggle Mirror
+> - Copy Selected Parts
+> - Toggle Mirror
 > Mirror Offset
 > Hide/Unhide Selected Parts
 > Toggle Snap-point Mode
