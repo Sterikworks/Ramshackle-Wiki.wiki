@@ -4,6 +4,10 @@ Figure A1:
 
 0. Crosshair & Placement Coordinates 
 1. Vessel part selection filtering options
+> - Select by Part Type
+> - Select by Part Name
+> - Select by User Defined Layers
+> - Select by Paint Id
 2. Hot-bar
 3. Configure Vessel Inputs
 4. Selected/Highlighted part info
