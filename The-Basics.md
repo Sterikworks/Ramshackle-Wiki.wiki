@@ -22,6 +22,15 @@ Figure A1:
 > - Position Snap Distance
 7. Designer Prompts Area
 8. Vessel Stats/Limits
+- Target Production Cost (LP)
+- Total Mass // Wheel Tonnage
+- Vessel Hull Durability
+- Part Count
+- Vessel Detectability
+- Module CPU cap
+- Structure CPU cap
+- Decor CPU cap
+
 9. Vessel Saving
 
 
