@@ -10,3 +10,6 @@ Select a cockpit from hot-bar, Should be slot [1] by default.
 Place cockpit the middle of the build area denoted by a faint white line.
 
 ***
+
+The cockpit or otherwise called the 'Driver' is the core of your vessel, and is the only 'Required' part. The vessel will not load unless it is present.
+All parts must in some way connect to the cockpit or else they are considered 'Not Welded' and will break off.
