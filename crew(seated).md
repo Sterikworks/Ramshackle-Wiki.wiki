@@ -1,0 +1,36 @@
+# Crew(Seated)
+
+![Crew(Seated)](images/crew(seated).png)
+
+## Description
+
+Can operate various  modules allowing for increased performance
+
+## Basic Stats
+
+- **Part Type**: Utillity
+- **Mass**: 100 tons
+- **Integrity**: 200
+- **Tier**: C
+- **Critical Part**: Yes (HP: 100)
+- **CPU Usage**: 5 (module)
+- **Unlock Level**: 2
+
+## Detailed Stats
+
+- **Workload**: Workload: 0%
+- **Ergonomics**: Ergonomics: 0%
+
+## Configuration Options
+
+- **Leg Angle**: Configurable via Slider
+
+## Variants
+
+- **Sitting** (ID: crew1)
+- **Standing** (ID: crew2)
+
+## Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Building Group**: 1
