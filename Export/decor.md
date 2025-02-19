@@ -3,10 +3,10 @@
 ## Table of Contents
 
 - [Tier I Modules](#tier-i-modules)
-  - [(Horn)Beep](#(horn)beep)
-  - [(Horn)Dixie](#(horn)dixie)
-  - [(Horn)La Cucaracha](#(horn)la-cucaracha)
-  - [(Horn)Train](#(horn)train)
+  - [(Horn)Beep](#hornbeep)
+  - [(Horn)Dixie](#horndixie)
+  - [(Horn)La Cucaracha](#hornla-cucaracha)
+  - [(Horn)Train](#horntrain)
   - [Antenna-1](#antenna-1)
   - [Cable-1](#cable-1)
   - [Exhaust-1](#exhaust-1)
