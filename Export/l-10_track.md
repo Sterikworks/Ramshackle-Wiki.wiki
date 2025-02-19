@@ -22,8 +22,8 @@ Puts torque to the ground. If the net weight on the roadwheels is greater than t
 
 ## Detailed Stats
 
-- [[images/stats/tonnage.png|alt=Tonnage]] **Tonnage**: Tonnage: 1000 kg
-- [[images/stats/starting_speed.png|alt=Starting Speed]] **Starting Speed**: Starting Speed: 100 kph
+- [[images/stats/tonnage.png|alt=Tonnage]] **Tonnage**: 1000 kg
+- [[images/stats/starting_speed.png|alt=Starting Speed]] **Starting Speed**: 100 kph
 
 ---
 

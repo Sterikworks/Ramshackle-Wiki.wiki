@@ -22,8 +22,8 @@ Puts torque to the ground. If the net weight on the wheel is greater than the to
 
 ## Detailed Stats
 
-- [[images/stats/max_tonnage.png|alt=Max Tonnage]] **Max Tonnage**: Max Tonnage: 6000 kg
-- [[images/stats/top_speed.png|alt=Top Speed]] **Top Speed**: Top Speed: 100 kph
+- [[images/stats/max_tonnage.png|alt=Max Tonnage]] **Max Tonnage**: 6000 kg
+- [[images/stats/top_speed.png|alt=Top Speed]] **Top Speed**: 100 kph
 
 ---
 

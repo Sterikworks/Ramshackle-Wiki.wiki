@@ -21,12 +21,12 @@ Controls the vessel, you may only have one.
 
 ## Detailed Stats
 
-- **Outputs Name**: Outputs Name: Core
+- **Outputs Name**: Core
 - [[images/stats/viewrange.png|alt=ViewRange]] **ViewRange**: N/A
-- [[images/stats/workload.png|alt=Workload]] **Workload**: Workload: 0%
-- [[images/stats/module.png|alt=Module]] **Module**: Module: 125points
-- [[images/stats/structrue.png|alt=Structrue]] **Structrue**: Structrue: 500points
-- [[images/stats/decor.png|alt=Decor]] **Decor**: Decor: 100points
+- [[images/stats/workload.png|alt=Workload]] **Workload**: 0%
+- [[images/stats/module.png|alt=Module]] **Module**: 125points
+- [[images/stats/structrue.png|alt=Structrue]] **Structrue**: 500points
+- [[images/stats/decor.png|alt=Decor]] **Decor**: 100points
 
 ---
 

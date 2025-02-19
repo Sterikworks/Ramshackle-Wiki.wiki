@@ -22,8 +22,8 @@ To be used at the end of the track, doenst support weight, but can be used to cl
 
 ## Detailed Stats
 
-- [[images/stats/tonnage.png|alt=Tonnage]] **Tonnage**: Tonnage: 1000 kg
-- [[images/stats/rolling_friction.png|alt=Rolling Friction]] **Rolling Friction**: Rolling Friction: 2 kph
+- [[images/stats/tonnage.png|alt=Tonnage]] **Tonnage**: 1000 kg
+- [[images/stats/rolling_friction.png|alt=Rolling Friction]] **Rolling Friction**: 2 kph
 
 ---
 

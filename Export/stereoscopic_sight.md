@@ -22,7 +22,7 @@ Use scroll to line up the picture & picture view to get a rough range estimate.
 
 ## Detailed Stats
 
-- [[images/stats/acquisition_speed.png|alt=Acquisition Speed]] **Acquisition Speed**: Acquisition Speed: 10vt/s
+- [[images/stats/acquisition_speed.png|alt=Acquisition Speed]] **Acquisition Speed**: 10vt/s
 
 ---
 

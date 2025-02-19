@@ -22,7 +22,7 @@ Lets you pass a drive through a piece of armor
 
 ## Detailed Stats
 
-- [[images/stats/torque_limit.png|alt=Torque Limit]] **Torque Limit**: Torque Limit: 100000N-m
+- [[images/stats/torque_limit.png|alt=Torque Limit]] **Torque Limit**: 100000N-m
 
 ---
 

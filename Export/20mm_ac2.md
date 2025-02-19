@@ -24,8 +24,8 @@ _No description available_
 
 - [[images/stats/velocity.png|alt=Velocity]] **Velocity**: N/A
 - [[images/stats/penatration.png|alt=Penatration]] **Penatration**: N/A
-- [[images/stats/reload.png|alt=Reload]] **Reload**: Reload: 5 sec.
-- [[images/stats/crew_focus.png|alt=Crew Focus]] **Crew Focus**: Crew Focus: 
+- [[images/stats/reload.png|alt=Reload]] **Reload**: 5 sec.
+- [[images/stats/crew_focus.png|alt=Crew Focus]] **Crew Focus**: 
 
 ---
 

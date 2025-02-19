@@ -23,11 +23,11 @@ Converts RPM for Torque via gears. Allows for reversing and gear ratio adjustmen
 
 ## Detailed Stats
 
-- [[images/stats/foward_gears.png|alt=Foward Gears]] **Foward Gears**: Foward Gears: 4
-- [[images/stats/reverse_gears.png|alt=Reverse Gears]] **Reverse Gears**: Reverse Gears: 1
-- [[images/stats/starting_ratio.png|alt=Starting Ratio]] **Starting Ratio**: Starting Ratio: 0.35
-- [[images/stats/shift_time.png|alt=Shift Time]] **Shift Time**: Shift Time: 1s
-- [[images/stats/crew_focus.png|alt=Crew Focus]] **Crew Focus**: Crew Focus: 
+- [[images/stats/foward_gears.png|alt=Foward Gears]] **Foward Gears**: 4
+- [[images/stats/reverse_gears.png|alt=Reverse Gears]] **Reverse Gears**: 1
+- [[images/stats/starting_ratio.png|alt=Starting Ratio]] **Starting Ratio**: 0.35
+- [[images/stats/shift_time.png|alt=Shift Time]] **Shift Time**: 1s
+- [[images/stats/crew_focus.png|alt=Crew Focus]] **Crew Focus**: 
 
 ---
 

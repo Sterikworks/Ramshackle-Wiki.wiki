@@ -23,8 +23,8 @@ Allows for zoom camera from location of sight. Includes laser rangefinder. Assig
 ## Detailed Stats
 
 - **Zoom: 6x**: Zoom: 6x
-- [[images/stats/acquisition_speed.png|alt=Acquisition Speed]] **Acquisition Speed**: Acquisition Speed: 20vt/s
-- [[images/stats/lase_time.png|alt=Lase Time]] **Lase Time**: Lase Time: 200ms
+- [[images/stats/acquisition_speed.png|alt=Acquisition Speed]] **Acquisition Speed**: 20vt/s
+- [[images/stats/lase_time.png|alt=Lase Time]] **Lase Time**: 200ms
 
 ---
 

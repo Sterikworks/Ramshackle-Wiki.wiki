@@ -22,8 +22,8 @@ Can operate various  modules allowing for increased performance
 
 ## Detailed Stats
 
-- [[images/stats/workload.png|alt=Workload]] **Workload**: Workload: 0%
-- **Ergonomics**: Ergonomics: 0%
+- [[images/stats/workload.png|alt=Workload]] **Workload**: 0%
+- **Ergonomics**: 0%
 
 ---
 
