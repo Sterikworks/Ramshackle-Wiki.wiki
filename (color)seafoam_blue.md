@@ -1,0 +1,34 @@
+# (Color)Seafoam Blue
+
+[[images/(color)seafoam_blue.png|alt=(Color)Seafoam Blue module icon]]
+
+## Description
+
+_No description available_
+
+---
+
+## Basic Stats
+
+- **Part Type**: Paint
+- **Mass**: 0 tons
+- **Integrity**: 0
+- **Tier**: I
+- **CPU Usage**: 0 (module)
+- **Tech Level**: 18
+- **Unlock Level**: 7
+
+---
+
+## Detailed Stats
+
+
+---
+
+
+---
+
+## Building Information
+
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1

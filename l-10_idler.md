@@ -1,0 +1,48 @@
+# L-10 Idler
+
+[[images/l-10_idler.png|alt=L-10 Idler module icon]]
+
+## Description
+
+To be used at the end of the track, doenst support weight, but can be used to climb obstacles.
+
+---
+
+## Basic Stats
+
+- **Part Type**: Traction
+- **Mass**: 35 tons
+- **Integrity**: 250
+- **Tier**: II
+- **CPU Usage**: 5 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+---
+
+## Detailed Stats
+
+- [[images/stats/tonnage.png|alt=Tonnage icon]] **Tonnage**: Tonnage: 1000 kg
+- [[images/stats/rolling_friction.png|alt=Rolling Friction icon]] **Rolling Friction**: Rolling Friction: 2 kph
+
+---
+
+## Configuration Options
+
+- **Track Tension**: Configurable via Slider
+
+## Variants
+
+- **Sprocket** (ID: trk4a)
+- **Road-Wheel** (ID: trk4b)
+- **Tensioner** (ID: trk4c)
+- **Return-Roller** (ID: trk4d)
+
+---
+
+## Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
