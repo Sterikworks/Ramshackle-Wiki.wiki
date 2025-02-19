@@ -10,7 +10,7 @@ A dense construction element, useful as counter weights and ballest
 
 ## Basic Stats
 
-- **Part Type**: Structure
+- **Part Type**: [Structure](structure.md)
 - **Mass**: 25 tons
 - **Integrity**: 10
 - **Tier**: C

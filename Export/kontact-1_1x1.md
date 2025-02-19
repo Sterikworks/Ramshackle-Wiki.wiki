@@ -10,7 +10,7 @@ One time use reactive armor, good at defeating low kinetic energy shells (HEAT/H
 
 ## Basic Stats
 
-- **Part Type**: Structure
+- **Part Type**: [Structure](structure.md)
 - **Mass**: 35 tons
 - **Integrity**: 300
 - **Tier**: IV

@@ -10,7 +10,7 @@ _No description available_
 
 ## Basic Stats
 
-- **Part Type**: Structure
+- **Part Type**: [Structure](structure.md)
 - **Mass**: 6 tons
 - **Integrity**: 4
 - **Tier**: I

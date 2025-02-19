@@ -10,7 +10,7 @@ Puts torque to the ground. If the net weight on the roadwheels is greater than t
 
 ## Basic Stats
 
-- **Part Type**: Traction
+- **Part Type**: [Traction](traction.md)
 - **Mass**: 300 tons
 - **Integrity**: 400
 - **Tier**: III

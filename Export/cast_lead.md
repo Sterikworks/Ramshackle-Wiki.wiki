@@ -10,7 +10,7 @@ A very dense Material, Good for counter weights or in some cases armor
 
 ## Basic Stats
 
-- **Part Type**: Structure
+- **Part Type**: [Structure](structure.md)
 - **Mass**: 25 tons
 - **Integrity**: 10
 - **Tier**: C

@@ -10,7 +10,7 @@ Connects to a Remote-Sight and enables its laser rangefinder.
 
 ## Basic Stats
 
-- **Part Type**: Firepower
+- **Part Type**: [Firepower](firepower.md)
 - **Mass**: 50 tons
 - **Integrity**: 100
 - **Tier**: III

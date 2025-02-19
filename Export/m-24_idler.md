@@ -10,7 +10,7 @@ To be used at the end of the track, doenst support weight, but can be used to cl
 
 ## Basic Stats
 
-- **Part Type**: Traction
+- **Part Type**: [Traction](traction.md)
 - **Mass**: 75 tons
 - **Integrity**: 350
 - **Tier**: II

@@ -10,7 +10,7 @@ Thin sheet metal, used for decorative trim
 
 ## Basic Stats
 
-- **Part Type**: Structure
+- **Part Type**: [Structure](structure.md)
 - **Mass**: 1 tons
 - **Integrity**: 1
 - **Tier**: C

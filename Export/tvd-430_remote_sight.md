@@ -10,7 +10,7 @@ Allows for zoom camera from location of sight. Includes laser rangefinder. Assig
 
 ## Basic Stats
 
-- **Part Type**: Utillity
+- **Part Type**: [Utillity](utillity.md)
 - **Mass**: 50 tons
 - **Integrity**: 200
 - **Tier**: V

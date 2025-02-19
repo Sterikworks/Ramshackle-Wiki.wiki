@@ -10,7 +10,7 @@ Controls the vessel, you may only have one.
 
 ## Basic Stats
 
-- **Part Type**: Utillity
+- **Part Type**: [Utillity](utillity.md)
 - **Mass**: 200 tons
 - **Integrity**: 200
 - **Tier**: C

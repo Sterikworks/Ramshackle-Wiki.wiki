@@ -11,7 +11,7 @@ A robust and easy way to connect components together
 
 ## Basic Stats
 
-- **Part Type**: Structure
+- **Part Type**: [Structure](structure.md)
 - **Mass**: 5 tons
 - **Integrity**: 20
 - **Tier**: C

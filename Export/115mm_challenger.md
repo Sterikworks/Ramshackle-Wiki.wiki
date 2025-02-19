@@ -10,7 +10,7 @@ _No description available_
 
 ## Basic Stats
 
-- **Part Type**: Firepower
+- **Part Type**: [Firepower](firepower.md)
 - **Mass**: 5000 tons
 - **Integrity**: 700
 - **Tier**: IV

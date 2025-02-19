@@ -10,7 +10,7 @@ A temporary decor item.
 
 ## Basic Stats
 
-- **Part Type**: Decor
+- **Part Type**: [Decor](decor.md)
 - **Mass**: 1 tons
 - **Integrity**: 1
 - **Tier**: I

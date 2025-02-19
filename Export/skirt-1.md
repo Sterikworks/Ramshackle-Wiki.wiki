@@ -10,7 +10,7 @@ _No description available_
 
 ## Basic Stats
 
-- **Part Type**: Decor
+- **Part Type**: [Decor](decor.md)
 - **Mass**: 1 tons
 - **Integrity**: 10
 - **Tier**: I

@@ -10,7 +10,7 @@ A heavier construction element, useful for robust hulls and for containing damag
 
 ## Basic Stats
 
-- **Part Type**: Structure
+- **Part Type**: [Structure](structure.md)
 - **Mass**: 6.5 tons
 - **Integrity**: 4.5
 - **Tier**: II

@@ -10,7 +10,7 @@ Converts RPM for Torque via gears. Allows for reversing and gear ratio adjustmen
 
 ## Basic Stats
 
-- **Part Type**: DriveTrain
+- **Part Type**: [DriveTrain](drivetrain.md)
 - **Mass**: 300 tons
 - **Integrity**: 250
 - **Tier**: III

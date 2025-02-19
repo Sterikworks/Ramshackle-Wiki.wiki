@@ -10,7 +10,7 @@ Uses electrical energy to supply torque to a drivetrain.  These can produce good
 
 ## Basic Stats
 
-- **Part Type**: DriveTrain
+- **Part Type**: [DriveTrain](drivetrain.md)
 - **Mass**: 100 tons
 - **Integrity**: 150
 - **Tier**: II

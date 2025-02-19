@@ -10,7 +10,7 @@ Connects large spans between drive components.
 
 ## Basic Stats
 
-- **Part Type**: DriveTrain
+- **Part Type**: [DriveTrain](drivetrain.md)
 - **Mass**: 10 tons
 - **Integrity**: 50
 - **Tier**: C

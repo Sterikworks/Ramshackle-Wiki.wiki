@@ -10,7 +10,7 @@ Use scroll to line up the picture & picture view to get a rough range estimate.
 
 ## Basic Stats
 
-- **Part Type**: Utillity
+- **Part Type**: [Utillity](utillity.md)
 - **Mass**: 150 tons
 - **Integrity**: 200
 - **Tier**: III

@@ -10,7 +10,7 @@ _No description available_
 
 ## Basic Stats
 
-- **Part Type**: Utillity
+- **Part Type**: [Utillity](utillity.md)
 - **Mass**: 40 tons
 - **Integrity**: 100
 - **Tier**: III

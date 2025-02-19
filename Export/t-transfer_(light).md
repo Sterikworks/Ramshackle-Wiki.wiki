@@ -10,7 +10,7 @@ Simply extends drive connections, use it to redirect, split, combine drive compo
 
 ## Basic Stats
 
-- **Part Type**: DriveTrain
+- **Part Type**: [DriveTrain](drivetrain.md)
 - **Mass**: 75 tons
 - **Integrity**: 100
 - **Tier**: C

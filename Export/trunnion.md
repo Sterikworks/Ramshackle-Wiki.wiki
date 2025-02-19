@@ -10,7 +10,7 @@ Need to aim the cannon up & down? Fear not! Attatch your weapons, mantels, heck 
 
 ## Basic Stats
 
-- **Part Type**: Utillity
+- **Part Type**: [Utillity](utillity.md)
 - **Mass**: 200 tons
 - **Integrity**: 400
 - **Tier**: I

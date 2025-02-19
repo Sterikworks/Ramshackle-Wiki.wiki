@@ -10,7 +10,7 @@ Supports the weight of the vessel, Add more to support more weight.
 
 ## Basic Stats
 
-- **Part Type**: Traction
+- **Part Type**: [Traction](traction.md)
 - **Mass**: 300 tons
 - **Integrity**: 300
 - **Tier**: III

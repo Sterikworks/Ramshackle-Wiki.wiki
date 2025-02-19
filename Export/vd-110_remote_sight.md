@@ -10,7 +10,7 @@ Allows for zoom camera from location of sight. Includes laser rangefinder.
 
 ## Basic Stats
 
-- **Part Type**: Utillity
+- **Part Type**: [Utillity](utillity.md)
 - **Mass**: 35 tons
 - **Integrity**: 200
 - **Tier**: III

@@ -10,7 +10,7 @@ Converts drivetrain torque into electrical energy. Energy output proportional to
 
 ## Basic Stats
 
-- **Part Type**: DriveTrain
+- **Part Type**: [DriveTrain](drivetrain.md)
 - **Mass**: 250 tons
 - **Integrity**: 200
 - **Tier**: III

@@ -10,7 +10,7 @@ Puts torque to the ground. If the net weight on the wheel is greater than the to
 
 ## Basic Stats
 
-- **Part Type**: Traction
+- **Part Type**: [Traction](traction.md)
 - **Mass**: 350 tons
 - **Integrity**: 200
 - **Tier**: II

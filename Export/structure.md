@@ -10,7 +10,7 @@ A lighter construction element, useful for covering large spans
 
 ## Basic Stats
 
-- **Part Type**: Structure
+- **Part Type**: [Structure](structure.md)
 - **Mass**: 4 tons
 - **Integrity**: 3
 - **Tier**: C

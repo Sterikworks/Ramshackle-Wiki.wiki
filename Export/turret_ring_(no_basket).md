@@ -10,7 +10,7 @@ The base of a turret, will pivot to point towards the mouse aim
 
 ## Basic Stats
 
-- **Part Type**: Utillity
+- **Part Type**: [Utillity](utillity.md)
 - **Mass**: 200 tons
 - **Integrity**: 400
 - **Tier**: I

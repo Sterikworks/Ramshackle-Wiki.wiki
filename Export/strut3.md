@@ -10,7 +10,7 @@ A robust and easy way to connect components together.
 
 ## Basic Stats
 
-- **Part Type**: Structure
+- **Part Type**: [Structure](structure.md)
 - **Mass**: 10 tons
 - **Integrity**: 40
 - **Tier**: C

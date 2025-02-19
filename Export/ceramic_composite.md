@@ -10,7 +10,7 @@ Armor designed to absorb energy instead of trying to negatie it. Ablative in nat
 
 ## Basic Stats
 
-- **Part Type**: Structure
+- **Part Type**: [Structure](structure.md)
 - **Mass**: 5 tons
 - **Integrity**: 4
 - **Tier**: V

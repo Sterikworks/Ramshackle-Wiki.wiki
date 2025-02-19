@@ -4,33 +4,32 @@
 
 ## Description
 
-Allows for zoom camera from location of sight. 
+Allows for zoom camera from location of sight.
 
 ---
 
 ## Basic Stats
 
-- **Part Type**: Firecontrol
-- **Mass**: 7 tons
-- **Integrity**: 100
+- **Part Type**: [Utillity](utillity.md)
+- **Mass**: 50 tons
+- **Integrity**: 200
 - **Tier**: II
 - **CPU Usage**: 1 (module)
 - **Tech Level**: 10
-- **Unlock Level**: 2
+- **Unlock Level**: 3
 
 ---
 
 ## Detailed Stats
 
 - **Zoom: 2x**: Zoom: 2x
+- [[images/stats/acquisition_speed.png|alt=Acquisition Speed]] **Acquisition Speed**: 10
 
 ---
 
+## Configuration Options
 
-## Variants
-
-- **Telescopic Sight** (ID: sight3)
-- **Telescopic Sight Long** (ID: sight3L)
+- **Length**: Configurable via Slider
 
 ---
 

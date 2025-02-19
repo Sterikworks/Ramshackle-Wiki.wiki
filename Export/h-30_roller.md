@@ -10,7 +10,7 @@ Simply supports track, useful for maintaining minimum gap distance
 
 ## Basic Stats
 
-- **Part Type**: Traction
+- **Part Type**: [Traction](traction.md)
 - **Mass**: 50 tons
 - **Integrity**: 150
 - **Tier**: II

@@ -10,7 +10,7 @@ What a dude to help out with moving stuff. Fear not!
 
 ## Basic Stats
 
-- **Part Type**: DriveTrain
+- **Part Type**: [DriveTrain](drivetrain.md)
 - **Mass**: 50 tons
 - **Integrity**: 100
 - **Tier**: I

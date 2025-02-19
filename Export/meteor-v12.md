@@ -10,7 +10,7 @@ Supplies Torque to a drivetrain. Can be paired together.
 
 ## Basic Stats
 
-- **Part Type**: DriveTrain
+- **Part Type**: [DriveTrain](drivetrain.md)
 - **Mass**: 900 tons
 - **Integrity**: 350
 - **Tier**: IV

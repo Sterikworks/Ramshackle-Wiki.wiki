@@ -10,7 +10,7 @@ _No description available_
 
 ## Basic Stats
 
-- **Part Type**: Paint
+- **Part Type**: [Paint](paint.md)
 - **Mass**: 0 tons
 - **Integrity**: 0
 - **Tier**: II

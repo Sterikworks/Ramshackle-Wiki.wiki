@@ -10,7 +10,7 @@ Lets you pass a drive through a piece of armor
 
 ## Basic Stats
 
-- **Part Type**: DriveTrain
+- **Part Type**: [DriveTrain](drivetrain.md)
 - **Mass**: 80 tons
 - **Integrity**: 100
 - **Tier**: C

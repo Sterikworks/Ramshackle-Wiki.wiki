@@ -10,7 +10,7 @@ Adds more voltage capacity to the electrical system.
 
 ## Basic Stats
 
-- **Part Type**: DriveTrain
+- **Part Type**: [DriveTrain](drivetrain.md)
 - **Mass**: 100 tons
 - **Integrity**: 50
 - **Tier**: II
