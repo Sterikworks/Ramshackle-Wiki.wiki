@@ -1,94 +1,1390 @@
 # DriveTrain Modules
 
-This page lists all modules in the DriveTrain category.
+## Table of Contents
 
-## Modules by Tier
+- [Tier C Modules](#tier-c-modules)
+  - [Axle (Heavy)](#axle-(heavy))
+  - [Axle (Light)](#axle-(light))
+  - [Drive Shaft](#drive-shaft)
+  - [Drive Shaft (Micro)](#drive-shaft-(micro))
+  - [H-Transfer](#h-transfer)
+  - [I-Transfer](#i-transfer)
+  - [L-Transfer](#l-transfer)
+  - [L-Transfer (Light)](#l-transfer-(light))
+  - [L-Transfer (Micro)](#l-transfer-(micro))
+  - [Pass Through](#pass-through)
+  - [Plus-Transfer](#plus-transfer)
+  - [Plus-Transfer (Heavy)](#plus-transfer-(heavy))
+  - [Torque Box](#torque-box)
+  - [Torque Case](#torque-case)
+  - [Torque Tube](#torque-tube)
+  - [T-Transfer](#t-transfer)
+  - [T-Transfer (Heavy)](#t-transfer-(heavy))
+  - [T-Transfer (Light)](#t-transfer-(light))
+  - [T-Transfer (Micro)](#t-transfer-(micro))
+  - [W-Transfer](#w-transfer)
+- [Tier I Modules](#tier-i-modules)
+  - [Crank](#crank)
+  - [Flathead-F12](#flathead-f12)
+  - [Flathead-I6](#flathead-i6)
+  - [Heavy Transmission 4 Speed](#heavy-transmission-4-speed)
+- [Tier II Modules](#tier-ii-modules)
+  - [12v Battery](#12v-battery)
+  - [Alternator-Mk1](#alternator-mk1)
+  - [Electric Motor (6-Pole)](#electric-motor-(6-pole))
+  - [Stepper Motor Mk1](#stepper-motor-mk1)
+- [Tier III Modules](#tier-iii-modules)
+  - [5 Speed Light Tank Gearbox](#5-speed-light-tank-gearbox)
+  - [Alternator-Mk2](#alternator-mk2)
+  - [Electric Motor (12-Pole)](#electric-motor-(12-pole))
+  - [Heavy Transmission 5 Speed](#heavy-transmission-5-speed)
+  - [Meteorite-V8](#meteorite-v8)
+  - [Stepper Motor-750w](#stepper-motor-750w)
+- [Tier IV Modules](#tier-iv-modules)
+  - [7 speed Tank Gearbox](#7-speed-tank-gearbox)
+  - [Alternator-Mk3](#alternator-mk3)
+  - [Electric Motor (24-Pole)](#electric-motor-(24-pole))
+  - [Heavy Transmission 7 Speed](#heavy-transmission-7-speed)
+  - [Meteor-V12](#meteor-v12)
+  - [Stepper Motor-1500w](#stepper-motor-1500w)
+- [Tier V Modules](#tier-v-modules)
+  - [Asteroid-X24](#asteroid-x24)
+  - [Electric Motor (28-Pole)](#electric-motor-(28-pole))
 
-### Tier C
+---
 
-| Module | Mass | Integrity | CPU Usage |
-| ------ | ---- | --------- | --------- |
-| [Axle (Heavy)](axle_(heavy).md) | 200 tons | 300 | 5 |
-| [Axle (Light)](axle_(light).md) | 100 tons | 150 | 5 |
-| [Drive Shaft](drive_shaft.md) | 10 tons | 50 | 1 |
-| [Drive Shaft (Micro)](drive_shaft_(micro).md) | 5 tons | 25 | 1 |
-| [H-Transfer](h-transfer.md) | 90 tons | 100 | 5 |
-| [I-Transfer](i-transfer.md) | 90 tons | 100 | 5 |
-| [L-Transfer](l-transfer.md) | 150 tons | 200 | 5 |
-| [L-Transfer (Light)](l-transfer_(light).md) | 70 tons | 100 | 5 |
-| [L-Transfer (Micro)](l-transfer_(micro).md) | 40 tons | 40 | 5 |
-| [Pass Through](pass_through.md) | 80 tons | 100 | 5 |
-| [Plus-Transfer](plus-transfer.md) | 150 tons | 200 | 5 |
-| [Plus-Transfer (Heavy)](plus-transfer_(heavy).md) | 250 tons | 300 | 5 |
-| [Torque Box](torque_box.md) | 200 tons | 200 | 1 |
-| [Torque Case](torque_case.md) | 200 tons | 200 | 1 |
-| [Torque Tube](torque_tube.md) | 100 tons | 200 | 1 |
-| [T-Transfer](t-transfer.md) | 150 tons | 200 | 5 |
-| [T-Transfer (Heavy)](t-transfer_(heavy).md) | 250 tons | 300 | 5 |
-| [T-Transfer (Light)](t-transfer_(light).md) | 75 tons | 100 | 5 |
-| [T-Transfer (Micro)](t-transfer_(micro).md) | 40 tons | 50 | 5 |
-| [W-Transfer](w-transfer.md) | 300 tons | 300 | 5 |
+## Tier C Modules
 
-### Tier I
+## Axle (Heavy)
 
-| Module | Mass | Integrity | CPU Usage |
-| ------ | ---- | --------- | --------- |
-| [Crank](crank.md) | 50 tons | 100 | 1 |
-| [Flathead-F12](flathead-f12.md) | 500 tons | 200 | 20 |
-| [Flathead-I6](flathead-i6.md) | 200 tons | 150 | 20 |
-| [Heavy Transmission 4 Speed](heavy_transmission_4_speed.md) | 175 tons | 200 | 5 |
+[[images/axle_(heavy).png|alt=Axle (Heavy) module icon]]
 
-### Tier II
+### Description
 
-| Module | Mass | Integrity | CPU Usage |
-| ------ | ---- | --------- | --------- |
-| [12v Battery](12v_battery.md) | 100 tons | 50 | 1 |
-| [Alternator-Mk1](alternator-mk1.md) | 100 tons | 100 | 5 |
-| [Electric Motor (6-Pole)](electric_motor_(6-pole).md) | 100 tons | 150 | 10 |
-| [Stepper Motor Mk1](stepper_motor_mk1.md) | 150 tons | 200 | 7 |
+Simply extends drive connections, use it to redirect, split, combine drive components
 
-### Tier III
+### Basic Stats
 
-| Module | Mass | Integrity | CPU Usage |
-| ------ | ---- | --------- | --------- |
-| [5 Speed Light Tank Gearbox](5_speed_light_tank_gearbox.md) | 500 tons | 300 | 5 |
-| [Alternator-Mk2](alternator-mk2.md) | 250 tons | 200 | 5 |
-| [Electric Motor (12-Pole)](electric_motor_(12-pole).md) | 200 tons | 250 | 10 |
-| [Heavy Transmission 5 Speed](heavy_transmission_5_speed.md) | 300 tons | 250 | 5 |
-| [Meteorite-V8](meteorite-v8.md) | 600 tons | 250 | 20 |
-| [Stepper Motor-750w](stepper_motor-750w.md) | 150 tons | 200 | 7 |
+- **Mass**: 200 tons
+- **Integrity**: 300
+- **Tier**: C
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 5 (structure)
+- **Tech Level**: 2
 
-### Tier IV
+### Detailed Stats
 
-| Module | Mass | Integrity | CPU Usage |
-| ------ | ---- | --------- | --------- |
-| [7 speed Tank Gearbox](7_speed_tank_gearbox.md) | 400 tons | 300 | 5 |
-| [Alternator-Mk3](alternator-mk3.md) | 500 tons | 400 | 5 |
-| [Electric Motor (24-Pole)](electric_motor_(24-pole).md) | 300 tons | 350 | 10 |
-| [Heavy Transmission 7 Speed](heavy_transmission_7_speed.md) | 400 tons | 300 | 5 |
-| [Meteor-V12](meteor-v12.md) | 900 tons | 350 | 20 |
-| [Stepper Motor-1500w](stepper_motor-1500w.md) | 150 tons | 200 | 7 |
+- [[images/stats/torque_limit.png|alt=Torque Limit]] **Torque Limit**: 100000N-m
 
-### Tier V
+### Building Information
 
-| Module | Mass | Integrity | CPU Usage |
-| ------ | ---- | --------- | --------- |
-| [Asteroid-X24](asteroid-x24.md) | 1350 tons | 450 | 20 |
-| [Electric Motor (28-Pole)](electric_motor_(28-pole).md) | 400 tons | 450 | 10 |
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
 
-## Module Gallery
+---
 
-[![Axle (Heavy)](images/axle_(heavy).png)](axle_(heavy).md) [![Axle (Light)](images/axle_(light).png)](axle_(light).md) [![Drive Shaft](images/drive_shaft.png)](drive_shaft.md) 
-[![Drive Shaft (Micro)](images/drive_shaft_(micro).png)](drive_shaft_(micro).md) [![H-Transfer](images/h-transfer.png)](h-transfer.md) [![I-Transfer](images/i-transfer.png)](i-transfer.md) 
-[![L-Transfer](images/l-transfer.png)](l-transfer.md) [![L-Transfer (Light)](images/l-transfer_(light).png)](l-transfer_(light).md) [![L-Transfer (Micro)](images/l-transfer_(micro).png)](l-transfer_(micro).md) 
-[![Pass Through](images/pass_through.png)](pass_through.md) [![Plus-Transfer](images/plus-transfer.png)](plus-transfer.md) [![Plus-Transfer (Heavy)](images/plus-transfer_(heavy).png)](plus-transfer_(heavy).md) 
-[![Torque Box](images/torque_box.png)](torque_box.md) [![Torque Case](images/torque_case.png)](torque_case.md) [![Torque Tube](images/torque_tube.png)](torque_tube.md) 
-[![T-Transfer](images/t-transfer.png)](t-transfer.md) [![T-Transfer (Heavy)](images/t-transfer_(heavy).png)](t-transfer_(heavy).md) [![T-Transfer (Light)](images/t-transfer_(light).png)](t-transfer_(light).md) 
-[![T-Transfer (Micro)](images/t-transfer_(micro).png)](t-transfer_(micro).md) [![W-Transfer](images/w-transfer.png)](w-transfer.md) [![Crank](images/crank.png)](crank.md) 
-[![Flathead-F12](images/flathead-f12.png)](flathead-f12.md) [![Flathead-I6](images/flathead-i6.png)](flathead-i6.md) [![Heavy Transmission 4 Speed](images/heavy_transmission_4_speed.png)](heavy_transmission_4_speed.md) 
-[![12v Battery](images/12v_battery.png)](12v_battery.md) [![Alternator-Mk1](images/alternator-mk1.png)](alternator-mk1.md) [![Electric Motor (6-Pole)](images/electric_motor_(6-pole).png)](electric_motor_(6-pole).md) 
-[![Stepper Motor Mk1](images/stepper_motor_mk1.png)](stepper_motor_mk1.md) [![5 Speed Light Tank Gearbox](images/5_speed_light_tank_gearbox.png)](5_speed_light_tank_gearbox.md) [![Alternator-Mk2](images/alternator-mk2.png)](alternator-mk2.md) 
-[![Electric Motor (12-Pole)](images/electric_motor_(12-pole).png)](electric_motor_(12-pole).md) [![Heavy Transmission 5 Speed](images/heavy_transmission_5_speed.png)](heavy_transmission_5_speed.md) [![Meteorite-V8](images/meteorite-v8.png)](meteorite-v8.md) 
-[![Stepper Motor-750w](images/stepper_motor-750w.png)](stepper_motor-750w.md) [![7 speed Tank Gearbox](images/7_speed_tank_gearbox.png)](7_speed_tank_gearbox.md) [![Alternator-Mk3](images/alternator-mk3.png)](alternator-mk3.md) 
-[![Electric Motor (24-Pole)](images/electric_motor_(24-pole).png)](electric_motor_(24-pole).md) [![Heavy Transmission 7 Speed](images/heavy_transmission_7_speed.png)](heavy_transmission_7_speed.md) [![Meteor-V12](images/meteor-v12.png)](meteor-v12.md) 
-[![Stepper Motor-1500w](images/stepper_motor-1500w.png)](stepper_motor-1500w.md) [![Asteroid-X24](images/asteroid-x24.png)](asteroid-x24.md) [![Electric Motor (28-Pole)](images/electric_motor_(28-pole).png)](electric_motor_(28-pole).md) 
+## Axle (Light)
+
+[[images/axle_(light).png|alt=Axle (Light) module icon]]
+
+### Description
+
+Simply extends drive connections, use it to redirect, split, combine drive components
+
+### Basic Stats
+
+- **Mass**: 100 tons
+- **Integrity**: 150
+- **Tier**: C
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 5 (structure)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/torque_limit.png|alt=Torque Limit]] **Torque Limit**: 50000N-m
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Drive Shaft
+
+[[images/drive_shaft.png|alt=Drive Shaft module icon]]
+
+### Description
+
+Connects large spans between drive components.
+
+### Basic Stats
+
+- **Mass**: 10 tons
+- **Integrity**: 50
+- **Tier**: C
+- **CPU Usage**: 1 (structure)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/torque_limit.png|alt=Torque Limit]] **Torque Limit**: 50000N-m
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Building Group**: 1
+
+---
+
+## Drive Shaft (Micro)
+
+[[images/drive_shaft_(micro).png|alt=Drive Shaft (Micro) module icon]]
+
+### Description
+
+Connects large spans between drive components.
+
+### Basic Stats
+
+- **Mass**: 5 tons
+- **Integrity**: 25
+- **Tier**: C
+- **CPU Usage**: 1 (structure)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/torque_limit.png|alt=Torque Limit]] **Torque Limit**: 10000N-m
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Building Group**: 1
+
+---
+
+## H-Transfer
+
+[[images/h-transfer.png|alt=H-Transfer module icon]]
+
+### Description
+
+Simply extends drive connections, use it to redirect, split, combine drive components
+
+### Basic Stats
+
+- **Mass**: 90 tons
+- **Integrity**: 100
+- **Tier**: C
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 5 (structure)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/torque_limit.png|alt=Torque Limit]] **Torque Limit**: 50000N-m
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## I-Transfer
+
+[[images/i-transfer.png|alt=I-Transfer module icon]]
+
+### Description
+
+Simply extends drive connections, use it to redirect, split, combine drive components
+
+### Basic Stats
+
+- **Mass**: 90 tons
+- **Integrity**: 100
+- **Tier**: C
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 5 (structure)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/torque_limit.png|alt=Torque Limit]] **Torque Limit**: 100000N-m
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## L-Transfer
+
+[[images/l-transfer.png|alt=L-Transfer module icon]]
+
+### Description
+
+Simply extends drive connections, use it to redirect, split, combine drive components
+
+### Basic Stats
+
+- **Mass**: 150 tons
+- **Integrity**: 200
+- **Tier**: C
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 5 (structure)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/torque_limit.png|alt=Torque Limit]] **Torque Limit**: 100000N-m
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## L-Transfer (Light)
+
+[[images/l-transfer_(light).png|alt=L-Transfer (Light) module icon]]
+
+### Description
+
+Simply extends drive connections, use it to redirect, split, combine drive components
+
+### Basic Stats
+
+- **Mass**: 70 tons
+- **Integrity**: 100
+- **Tier**: C
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 5 (structure)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/torque_limit.png|alt=Torque Limit]] **Torque Limit**: 50000N-m
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## L-Transfer (Micro)
+
+[[images/l-transfer_(micro).png|alt=L-Transfer (Micro) module icon]]
+
+### Description
+
+Simply extends drive connections, use it to redirect, split, combine drive components
+
+### Basic Stats
+
+- **Mass**: 40 tons
+- **Integrity**: 40
+- **Tier**: C
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 5 (structure)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/torque_limit.png|alt=Torque Limit]] **Torque Limit**: 10000N-m
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Pass Through
+
+[[images/pass_through.png|alt=Pass Through module icon]]
+
+### Description
+
+Lets you pass a drive through a piece of armor
+
+### Basic Stats
+
+- **Mass**: 80 tons
+- **Integrity**: 100
+- **Tier**: C
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 5 (structure)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/torque_limit.png|alt=Torque Limit]] **Torque Limit**: 100000N-m
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Plus-Transfer
+
+[[images/plus-transfer.png|alt=Plus-Transfer module icon]]
+
+### Description
+
+Simply extends drive connections, use it to redirect, split, combine drive components
+
+### Basic Stats
+
+- **Mass**: 150 tons
+- **Integrity**: 200
+- **Tier**: C
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 5 (structure)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/torque_limit.png|alt=Torque Limit]] **Torque Limit**: 100000N-m
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Plus-Transfer (Heavy)
+
+[[images/plus-transfer_(heavy).png|alt=Plus-Transfer (Heavy) module icon]]
+
+### Description
+
+Simply extends drive connections, use it to redirect, split, combine drive components
+
+### Basic Stats
+
+- **Mass**: 250 tons
+- **Integrity**: 300
+- **Tier**: C
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 5 (structure)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/torque_limit.png|alt=Torque Limit]] **Torque Limit**: 100000N-m
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Torque Box
+
+[[images/torque_box.png|alt=Torque Box module icon]]
+
+### Description
+
+Connects large spans between drive components. Can be structural
+
+### Basic Stats
+
+- **Mass**: 200 tons
+- **Integrity**: 200
+- **Tier**: C
+- **CPU Usage**: 1 (structure)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/torque_limit.png|alt=Torque Limit]] **Torque Limit**: 100000N-m
+
+### Configuration Options
+
+- **Length**: Configurable via Slider
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Torque Case
+
+[[images/torque_case.png|alt=Torque Case module icon]]
+
+### Description
+
+Connects large spans between drive components. Can be structural
+
+### Basic Stats
+
+- **Mass**: 200 tons
+- **Integrity**: 200
+- **Tier**: C
+- **CPU Usage**: 1 (structure)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/torque_limit.png|alt=Torque Limit]] **Torque Limit**: 100000N-m
+
+### Configuration Options
+
+- **Length**: Configurable via Slider
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Torque Tube
+
+[[images/torque_tube.png|alt=Torque Tube module icon]]
+
+### Description
+
+Connects large spans between drive components. Can be structural
+
+### Basic Stats
+
+- **Mass**: 100 tons
+- **Integrity**: 200
+- **Tier**: C
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 1 (structure)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/torque_limit.png|alt=Torque Limit]] **Torque Limit**: 100000N-m
+
+### Configuration Options
+
+- **Length**: Configurable via Slider
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## T-Transfer
+
+[[images/t-transfer.png|alt=T-Transfer module icon]]
+
+### Description
+
+Simply extends drive connections, use it to redirect, split, combine drive components
+
+### Basic Stats
+
+- **Mass**: 150 tons
+- **Integrity**: 200
+- **Tier**: C
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 5 (structure)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/torque_limit.png|alt=Torque Limit]] **Torque Limit**: 100000N-m
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## T-Transfer (Heavy)
+
+[[images/t-transfer_(heavy).png|alt=T-Transfer (Heavy) module icon]]
+
+### Description
+
+Simply extends drive connections, use it to redirect, split, combine drive components
+
+### Basic Stats
+
+- **Mass**: 250 tons
+- **Integrity**: 300
+- **Tier**: C
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 5 (structure)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/torque_limit.png|alt=Torque Limit]] **Torque Limit**: 100000N-m
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## T-Transfer (Light)
+
+[[images/t-transfer_(light).png|alt=T-Transfer (Light) module icon]]
+
+### Description
+
+Simply extends drive connections, use it to redirect, split, combine drive components
+
+### Basic Stats
+
+- **Mass**: 75 tons
+- **Integrity**: 100
+- **Tier**: C
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 5 (structure)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/torque_limit.png|alt=Torque Limit]] **Torque Limit**: 50000N-m
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## T-Transfer (Micro)
+
+[[images/t-transfer_(micro).png|alt=T-Transfer (Micro) module icon]]
+
+### Description
+
+Simply extends drive connections, use it to redirect, split, combine drive components
+
+### Basic Stats
+
+- **Mass**: 40 tons
+- **Integrity**: 50
+- **Tier**: C
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 5 (structure)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/torque_limit.png|alt=Torque Limit]] **Torque Limit**: 10000N-m
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## W-Transfer
+
+[[images/w-transfer.png|alt=W-Transfer module icon]]
+
+### Description
+
+Simply extends drive connections, use it to redirect, split, combine drive components
+
+### Basic Stats
+
+- **Mass**: 300 tons
+- **Integrity**: 300
+- **Tier**: C
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 5 (structure)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/torque_limit.png|alt=Torque Limit]] **Torque Limit**: 100000N-m
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Tier I Modules
+
+## Crank
+
+[[images/crank.png|alt=Crank module icon]]
+
+### Description
+
+What a dude to help out with moving stuff. Fear not!
+
+### Basic Stats
+
+- **Mass**: 50 tons
+- **Integrity**: 100
+- **Tier**: I
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 1 (module)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/capacity.png|alt=Capacity]] **Capacity**: N/A
+- [[images/stats/crew_focus.png|alt=Crew Focus]] **Crew Focus**: 
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Flathead-F12
+
+[[images/flathead-f12.png|alt=Flathead-F12 module icon]]
+
+### Description
+
+Supplies Torque to a drivetrain. Can be paired together.
+
+### Basic Stats
+
+- **Mass**: 500 tons
+- **Integrity**: 200
+- **Tier**: I
+- **Critical Part**: Yes (HP: 100)
+- **CPU Usage**: 20 (module)
+- **Tech Level**: 4
+- **Unlock Level**: 4
+
+### Detailed Stats
+
+- [[images/stats/horse_power.png|alt=Horse Power]] **Horse Power**: 287
+- [[images/stats/peak_power.png|alt=Peak Power]] **Peak Power**: 1370 rpm
+- [[images/stats/torque.png|alt=Torque]] **Torque**: 11500 N-m
+
+### Configuration Options
+
+- **Ignore Demand**: Configurable via Toggle
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Flathead-I6
+
+[[images/flathead-i6.png|alt=Flathead-I6 module icon]]
+
+### Description
+
+Supplies Torque to a drivetrain. Can be paired together.
+
+### Basic Stats
+
+- **Mass**: 200 tons
+- **Integrity**: 150
+- **Tier**: I
+- **Critical Part**: Yes (HP: 75)
+- **CPU Usage**: 20 (module)
+- **Tech Level**: 4
+- **Unlock Level**: 1
+
+### Detailed Stats
+
+- [[images/stats/horse_power.png|alt=Horse Power]] **Horse Power**: 169
+- [[images/stats/peak_power.png|alt=Peak Power]] **Peak Power**: 1370 rpm
+- [[images/stats/torque.png|alt=Torque]] **Torque**: 6800 N-m
+
+### Configuration Options
+
+- **Ignore Demand**: Configurable via Toggle
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Heavy Transmission 4 Speed
+
+[[images/heavy_transmission_4_speed.png|alt=Heavy Transmission 4 Speed module icon]]
+
+### Description
+
+Converts RPM for Torque via gears. Allows for reversing and gear ratio adjustment. Set a input to select drive direction. Place between engines and drive components
+
+### Basic Stats
+
+- **Mass**: 175 tons
+- **Integrity**: 200
+- **Tier**: I
+- **Critical Part**: Yes (HP: 100)
+- **CPU Usage**: 5 (module)
+- **Tech Level**: 3
+- **Unlock Level**: 1
+
+### Detailed Stats
+
+- [[images/stats/foward_gears.png|alt=Foward Gears]] **Foward Gears**: 4
+- [[images/stats/reverse_gears.png|alt=Reverse Gears]] **Reverse Gears**: 1
+- [[images/stats/starting_ratio.png|alt=Starting Ratio]] **Starting Ratio**: 0.35
+- [[images/stats/shift_time.png|alt=Shift Time]] **Shift Time**: 1s
+- [[images/stats/crew_focus.png|alt=Crew Focus]] **Crew Focus**: 
+
+### Configuration Options
+
+- **Crew Ignore**: Configurable via Toggle
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Tier II Modules
+
+## 12v Battery
+
+[[images/12v_battery.png|alt=12v Battery module icon]]
+
+### Description
+
+Adds more voltage capacity to the electrical system.
+
+### Basic Stats
+
+- **Mass**: 100 tons
+- **Integrity**: 50
+- **Tier**: II
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 1 (module)
+- **Tech Level**: 2
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Alternator-Mk1
+
+[[images/alternator-mk1.png|alt=Alternator-Mk1 module icon]]
+
+### Description
+
+Converts drivetrain torque into electrical energy. Energy output proportional to input torque, but some power is lost from inefficiency.
+
+### Basic Stats
+
+- **Mass**: 100 tons
+- **Integrity**: 100
+- **Tier**: II
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 5 (module)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/efficiency.png|alt=Efficiency]] **Efficiency**: 50%
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Electric Motor (6-Pole)
+
+[[images/electric_motor_(6-pole).png|alt=Electric Motor (6-Pole) module icon]]
+
+### Description
+
+Uses electrical energy to supply torque to a drivetrain.  These can produce good torque at very low RPM. Perfect for when percision is required.
+
+### Basic Stats
+
+- **Mass**: 100 tons
+- **Integrity**: 150
+- **Tier**: II
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 10 (module)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/horse_power.png|alt=Horse Power]] **Horse Power**: 12
+- [[images/stats/peak_power.png|alt=Peak Power]] **Peak Power**: 1020 rpm
+- [[images/stats/torque.png|alt=Torque]] **Torque**: 1500 N-m
+
+### Configuration Options
+
+- **Ignore Demand**: Configurable via Toggle
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Stepper Motor Mk1
+
+[[images/stepper_motor_mk1.png|alt=Stepper Motor Mk1 module icon]]
+
+### Description
+
+_No description available_
+
+### Basic Stats
+
+- **Mass**: 150 tons
+- **Integrity**: 200
+- **Tier**: II
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 7 (structure)
+- **Tech Level**: 2
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Tier III Modules
+
+## 5 Speed Light Tank Gearbox
+
+[[images/5_speed_light_tank_gearbox.png|alt=5 Speed Light Tank Gearbox module icon]]
+
+### Description
+
+Converts RPM for Torque via gears. Allows for reversing and gear ratio adjustment. Set a input to select drive direction. Place between engines and drive components
+
+### Basic Stats
+
+- **Mass**: 500 tons
+- **Integrity**: 300
+- **Tier**: III
+- **Critical Part**: Yes (HP: 150)
+- **CPU Usage**: 5 (module)
+- **Tech Level**: 3
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/foward_gears.png|alt=Foward Gears]] **Foward Gears**: 5
+- [[images/stats/reverse_gears.png|alt=Reverse Gears]] **Reverse Gears**: 1
+- [[images/stats/starting_ratio.png|alt=Starting Ratio]] **Starting Ratio**: 0.35
+- [[images/stats/shift_time.png|alt=Shift Time]] **Shift Time**: 0.5s
+- [[images/stats/crew_focus.png|alt=Crew Focus]] **Crew Focus**: 
+
+### Configuration Options
+
+- **Crew Ignore**: Configurable via Toggle
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Alternator-Mk2
+
+[[images/alternator-mk2.png|alt=Alternator-Mk2 module icon]]
+
+### Description
+
+Converts drivetrain torque into electrical energy. Energy output proportional to input torque, but some power is lost from inefficiency.
+
+### Basic Stats
+
+- **Mass**: 250 tons
+- **Integrity**: 200
+- **Tier**: III
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 5 (module)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/efficiency.png|alt=Efficiency]] **Efficiency**: 75%
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Electric Motor (12-Pole)
+
+[[images/electric_motor_(12-pole).png|alt=Electric Motor (12-Pole) module icon]]
+
+### Description
+
+Uses electrical energy to supply torque to a drivetrain.  These can produce good torque at very low RPM. Perfect for when percision is required.
+
+### Basic Stats
+
+- **Mass**: 200 tons
+- **Integrity**: 250
+- **Tier**: III
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 10 (module)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/horse_power.png|alt=Horse Power]] **Horse Power**: 27
+- [[images/stats/peak_power.png|alt=Peak Power]] **Peak Power**: 1700 rpm
+- [[images/stats/torque.png|alt=Torque]] **Torque**: 2000 N-m
+
+### Configuration Options
+
+- **Ignore Demand**: Configurable via Toggle
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Heavy Transmission 5 Speed
+
+[[images/heavy_transmission_5_speed.png|alt=Heavy Transmission 5 Speed module icon]]
+
+### Description
+
+Converts RPM for Torque via gears. Allows for reversing and gear ratio adjustment. Set a input to select drive direction. Place between engines and drive components
+
+### Basic Stats
+
+- **Mass**: 300 tons
+- **Integrity**: 250
+- **Tier**: III
+- **Critical Part**: Yes (HP: 125)
+- **CPU Usage**: 5 (module)
+- **Tech Level**: 3
+- **Unlock Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/foward_gears.png|alt=Foward Gears]] **Foward Gears**: 5
+- [[images/stats/reverse_gears.png|alt=Reverse Gears]] **Reverse Gears**: 2
+- [[images/stats/starting_ratio.png|alt=Starting Ratio]] **Starting Ratio**: 0.35
+- [[images/stats/shift_time.png|alt=Shift Time]] **Shift Time**: 1s
+- [[images/stats/crew_focus.png|alt=Crew Focus]] **Crew Focus**: 
+
+### Configuration Options
+
+- **Crew Ignore**: Configurable via Toggle
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Meteorite-V8
+
+[[images/meteorite-v8.png|alt=Meteorite-V8 module icon]]
+
+### Description
+
+Supplies Torque to a drivetrain. Can be paired together.
+
+### Basic Stats
+
+- **Mass**: 600 tons
+- **Integrity**: 250
+- **Tier**: III
+- **Critical Part**: Yes (HP: 125)
+- **CPU Usage**: 20 (module)
+- **Tech Level**: 4
+- **Unlock Level**: 5
+
+### Detailed Stats
+
+- [[images/stats/horse_power.png|alt=Horse Power]] **Horse Power**: 332
+- [[images/stats/peak_power.png|alt=Peak Power]] **Peak Power**: 1520 rpm
+- [[images/stats/torque.png|alt=Torque]] **Torque**: 12000 N-m
+
+### Configuration Options
+
+- **Ignore Demand**: Configurable via Toggle
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Stepper Motor-750w
+
+[[images/stepper_motor-750w.png|alt=Stepper Motor-750w module icon]]
+
+### Description
+
+_No description available_
+
+### Basic Stats
+
+- **Mass**: 150 tons
+- **Integrity**: 200
+- **Tier**: III
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 7 (structure)
+- **Tech Level**: 2
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Tier IV Modules
+
+## 7 speed Tank Gearbox
+
+[[images/7_speed_tank_gearbox.png|alt=7 speed Tank Gearbox module icon]]
+
+### Description
+
+Converts RPM for Torque via gears. Allows for reversing and gear ratio adjustment. Set a input to select drive direction. Place between engines and drive components
+
+### Basic Stats
+
+- **Mass**: 400 tons
+- **Integrity**: 300
+- **Tier**: IV
+- **Critical Part**: Yes (HP: 150)
+- **CPU Usage**: 5 (module)
+- **Tech Level**: 3
+- **Unlock Level**: 8
+
+### Detailed Stats
+
+- [[images/stats/foward_gears.png|alt=Foward Gears]] **Foward Gears**: 7
+- [[images/stats/reverse_gears.png|alt=Reverse Gears]] **Reverse Gears**: 2
+- [[images/stats/starting_ratio.png|alt=Starting Ratio]] **Starting Ratio**: 0.35
+- [[images/stats/shift_time.png|alt=Shift Time]] **Shift Time**: 1s
+- [[images/stats/crew_focus.png|alt=Crew Focus]] **Crew Focus**: 
+
+### Configuration Options
+
+- **Crew Ignore**: Configurable via Toggle
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Alternator-Mk3
+
+[[images/alternator-mk3.png|alt=Alternator-Mk3 module icon]]
+
+### Description
+
+Converts drivetrain torque into electrical energy. Energy output proportional to input torque, but some power is lost from inefficiency.
+
+### Basic Stats
+
+- **Mass**: 500 tons
+- **Integrity**: 400
+- **Tier**: IV
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 5 (module)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/efficiency.png|alt=Efficiency]] **Efficiency**: 95%
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Electric Motor (24-Pole)
+
+[[images/electric_motor_(24-pole).png|alt=Electric Motor (24-Pole) module icon]]
+
+### Description
+
+Uses electrical energy to supply torque to a drivetrain.  These can produce good torque at very low RPM. Perfect for when percision is required.
+
+### Basic Stats
+
+- **Mass**: 300 tons
+- **Integrity**: 350
+- **Tier**: IV
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 10 (module)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/horse_power.png|alt=Horse Power]] **Horse Power**: 122
+- [[images/stats/peak_power.png|alt=Peak Power]] **Peak Power**: 2550 rpm
+- [[images/stats/torque.png|alt=Torque]] **Torque**: 6000 N-m
+
+### Configuration Options
+
+- **Ignore Demand**: Configurable via Toggle
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Heavy Transmission 7 Speed
+
+[[images/heavy_transmission_7_speed.png|alt=Heavy Transmission 7 Speed module icon]]
+
+### Description
+
+Converts RPM for Torque via gears. Allows for reversing and gear ratio adjustment. Set a input to select drive direction. Place between engines and drive components
+
+### Basic Stats
+
+- **Mass**: 400 tons
+- **Integrity**: 300
+- **Tier**: IV
+- **Critical Part**: Yes (HP: 150)
+- **CPU Usage**: 5 (module)
+- **Tech Level**: 3
+- **Unlock Level**: 4
+
+### Detailed Stats
+
+- [[images/stats/foward_gears.png|alt=Foward Gears]] **Foward Gears**: 7
+- [[images/stats/reverse_gears.png|alt=Reverse Gears]] **Reverse Gears**: 3
+- [[images/stats/starting_ratio.png|alt=Starting Ratio]] **Starting Ratio**: 0.35
+- [[images/stats/shift_time.png|alt=Shift Time]] **Shift Time**: 0.5s
+- [[images/stats/crew_focus.png|alt=Crew Focus]] **Crew Focus**: 
+
+### Configuration Options
+
+- **Crew Ignore**: Configurable via Toggle
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Meteor-V12
+
+[[images/meteor-v12.png|alt=Meteor-V12 module icon]]
+
+### Description
+
+Supplies Torque to a drivetrain. Can be paired together.
+
+### Basic Stats
+
+- **Mass**: 900 tons
+- **Integrity**: 350
+- **Tier**: IV
+- **Critical Part**: Yes (HP: 175)
+- **CPU Usage**: 20 (module)
+- **Tech Level**: 4
+- **Unlock Level**: 10
+
+### Detailed Stats
+
+- [[images/stats/horse_power.png|alt=Horse Power]] **Horse Power**: 720
+- [[images/stats/peak_power.png|alt=Peak Power]] **Peak Power**: 1520 rpm
+- [[images/stats/torque.png|alt=Torque]] **Torque**: 26000 N-m
+
+### Configuration Options
+
+- **Ignore Demand**: Configurable via Toggle
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Stepper Motor-1500w
+
+[[images/stepper_motor-1500w.png|alt=Stepper Motor-1500w module icon]]
+
+### Description
+
+_No description available_
+
+### Basic Stats
+
+- **Mass**: 150 tons
+- **Integrity**: 200
+- **Tier**: IV
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 7 (structure)
+- **Tech Level**: 2
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Tier V Modules
+
+## Asteroid-X24
+
+[[images/asteroid-x24.png|alt=Asteroid-X24 module icon]]
+
+### Description
+
+Supplies Torque to a drivetrain. Can be paired together.
+
+### Basic Stats
+
+- **Mass**: 1350 tons
+- **Integrity**: 450
+- **Tier**: V
+- **Critical Part**: Yes (HP: 225)
+- **CPU Usage**: 20 (module)
+- **Tech Level**: 4
+- **Unlock Level**: 15
+
+### Detailed Stats
+
+- [[images/stats/horse_power.png|alt=Horse Power]] **Horse Power**: 1108
+- [[images/stats/peak_power.png|alt=Peak Power]] **Peak Power**: 1520 rpm
+- [[images/stats/torque.png|alt=Torque]] **Torque**: 40000 N-m
+
+### Configuration Options
+
+- **Ignore Demand**: Configurable via Toggle
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Electric Motor (28-Pole)
+
+[[images/electric_motor_(28-pole).png|alt=Electric Motor (28-Pole) module icon]]
+
+### Description
+
+Uses electrical energy to supply torque to a drivetrain.  These can produce good torque at very low RPM. Perfect for when percision is required.
+
+### Basic Stats
+
+- **Mass**: 400 tons
+- **Integrity**: 450
+- **Tier**: V
+- **Critical Part**: Yes (HP: 0)
+- **CPU Usage**: 10 (module)
+- **Tech Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/horse_power.png|alt=Horse Power]] **Horse Power**: 245
+- [[images/stats/peak_power.png|alt=Peak Power]] **Peak Power**: 3400 rpm
+- [[images/stats/torque.png|alt=Torque]] **Torque**: 9000 N-m
+
+### Configuration Options
+
+- **Ignore Demand**: Configurable via Toggle
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+

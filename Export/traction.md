@@ -1,72 +1,1360 @@
 # Traction Modules
 
-This page lists all modules in the Traction category.
+## Table of Contents
 
-## Modules by Tier
+- [Tier I Modules](#tier-i-modules)
+  - [H-20 RoadWheel](#h-20-roadwheel)
+  - [Lite Wheel 1(ST)](#lite-wheel-1(st))
+- [Tier II Modules](#tier-ii-modules)
+  - [H-30 Idler](#h-30-idler)
+  - [H-30 RoadWheel](#h-30-roadwheel)
+  - [H-30 Roller](#h-30-roller)
+  - [H-30 Track](#h-30-track)
+  - [Heavy Wheel 1(ST)](#heavy-wheel-1(st))
+  - [L-10 Idler](#l-10-idler)
+  - [L-10 RoadWheel](#l-10-roadwheel)
+  - [L-10 Roller](#l-10-roller)
+  - [L-10 Track](#l-10-track)
+  - [M-24 Idler](#m-24-idler)
+  - [M-24 RoadWheel](#m-24-roadwheel)
+  - [M-24 Roller](#m-24-roller)
+  - [M-24 Track](#m-24-track)
+  - [Medium Wheel 1(ST)](#medium-wheel-1(st))
+- [Tier III Modules](#tier-iii-modules)
+  - [H-40 Idler](#h-40-idler)
+  - [H-40 RoadWheel](#h-40-roadwheel)
+  - [H-40 Roller](#h-40-roller)
+  - [H-40 Track](#h-40-track)
+  - [Heavy Wheel 1(Duel)](#heavy-wheel-1(duel))
+  - [Heavy Wheel 2(ST)](#heavy-wheel-2(st))
+  - [L-20 Idler](#l-20-idler)
+  - [L-20 RoadWheel](#l-20-roadwheel)
+  - [L-20 Roller](#l-20-roller)
+  - [L-20 Track](#l-20-track)
+  - [Lite Wheel 2(ST)](#lite-wheel-2(st))
+  - [M-44 Idler](#m-44-idler)
+  - [M-44 RoadWheel](#m-44-roadwheel)
+  - [M-44 Roller](#m-44-roller)
+  - [M-44 Track](#m-44-track)
+  - [Medium Wheel 2(ST)](#medium-wheel-2(st))
+- [Tier V Modules](#tier-v-modules)
+  - [Ion Hover](#ion-hover)
 
-### Tier I
+---
 
-| Module | Mass | Integrity | CPU Usage |
-| ------ | ---- | --------- | --------- |
-| [H-20 RoadWheel](h-20_roadwheel.md) | 200 tons | 200 | 10 |
-| [Lite Wheel 1(ST)](lite_wheel_1(st).md) | 200 tons | 200 | 15 |
+## Tier I Modules
 
-### Tier II
+## H-20 RoadWheel
 
-| Module | Mass | Integrity | CPU Usage |
-| ------ | ---- | --------- | --------- |
-| [H-30 Idler](h-30_idler.md) | 150 tons | 500 | 5 |
-| [H-30 RoadWheel](h-30_roadwheel.md) | 300 tons | 350 | 10 |
-| [H-30 Roller](h-30_roller.md) | 50 tons | 150 | 2 |
-| [H-30 Track](h-30_track.md) | 300 tons | 500 | 10 |
-| [Heavy Wheel 1(ST)](heavy_wheel_1(st).md) | 350 tons | 200 | 15 |
-| [L-10 Idler](l-10_idler.md) | 35 tons | 250 | 5 |
-| [L-10 RoadWheel](l-10_roadwheel.md) | 75 tons | 150 | 10 |
-| [L-10 Roller](l-10_roller.md) | 10 tons | 100 | 2 |
-| [L-10 Track](l-10_track.md) | 75 tons | 250 | 10 |
-| [M-24 Idler](m-24_idler.md) | 75 tons | 350 | 5 |
-| [M-24 RoadWheel](m-24_roadwheel.md) | 200 tons | 250 | 10 |
-| [M-24 Roller](m-24_roller.md) | 25 tons | 150 | 2 |
-| [M-24 Track](m-24_track.md) | 200 tons | 350 | 10 |
-| [Medium Wheel 1(ST)](medium_wheel_1(st).md) | 300 tons | 200 | 15 |
+[[images/h-20_roadwheel.png|alt=H-20 RoadWheel module icon]]
 
-### Tier III
+### Description
 
-| Module | Mass | Integrity | CPU Usage |
-| ------ | ---- | --------- | --------- |
-| [H-40 Idler](h-40_idler.md) | 200 tons | 600 | 5 |
-| [H-40 RoadWheel](h-40_roadwheel.md) | 500 tons | 450 | 10 |
-| [H-40 Roller](h-40_roller.md) | 50 tons | 200 | 2 |
-| [H-40 Track](h-40_track.md) | 500 tons | 600 | 10 |
-| [Heavy Wheel 1(Duel)](heavy_wheel_1(duel).md) | 375 tons | 200 | 15 |
-| [Heavy Wheel 2(ST)](heavy_wheel_2(st).md) | 375 tons | 200 | 15 |
-| [L-20 Idler](l-20_idler.md) | 50 tons | 300 | 5 |
-| [L-20 RoadWheel](l-20_roadwheel.md) | 100 tons | 200 | 10 |
-| [L-20 Roller](l-20_roller.md) | 10 tons | 150 | 2 |
-| [L-20 Track](l-20_track.md) | 100 tons | 300 | 10 |
-| [Lite Wheel 2(ST)](lite_wheel_2(st).md) | 250 tons | 200 | 15 |
-| [M-44 Idler](m-44_idler.md) | 125 tons | 400 | 5 |
-| [M-44 RoadWheel](m-44_roadwheel.md) | 300 tons | 300 | 10 |
-| [M-44 Roller](m-44_roller.md) | 25 tons | 200 | 2 |
-| [M-44 Track](m-44_track.md) | 300 tons | 400 | 10 |
-| [Medium Wheel 2(ST)](medium_wheel_2(st).md) | 325 tons | 200 | 15 |
+Supports the weight of the vessel, Add more to support more weight.
 
-### Tier V
+### Basic Stats
 
-| Module | Mass | Integrity | CPU Usage |
-| ------ | ---- | --------- | --------- |
-| [Ion Hover](ion_hover.md) | 500 tons | 0 | 20 |
+- **Mass**: 200 tons
+- **Integrity**: 200
+- **Tier**: I
+- **CPU Usage**: 10 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
 
-## Module Gallery
+### Detailed Stats
 
-[![H-20 RoadWheel](images/h-20_roadwheel.png)](h-20_roadwheel.md) [![Lite Wheel 1(ST)](images/lite_wheel_1(st).png)](lite_wheel_1(st).md) [![H-30 Idler](images/h-30_idler.png)](h-30_idler.md) 
-[![H-30 RoadWheel](images/h-30_roadwheel.png)](h-30_roadwheel.md) [![H-30 Roller](images/h-30_roller.png)](h-30_roller.md) [![H-30 Track](images/h-30_track.png)](h-30_track.md) 
-[![Heavy Wheel 1(ST)](images/heavy_wheel_1(st).png)](heavy_wheel_1(st).md) [![L-10 Idler](images/l-10_idler.png)](l-10_idler.md) [![L-10 RoadWheel](images/l-10_roadwheel.png)](l-10_roadwheel.md) 
-[![L-10 Roller](images/l-10_roller.png)](l-10_roller.md) [![L-10 Track](images/l-10_track.png)](l-10_track.md) [![M-24 Idler](images/m-24_idler.png)](m-24_idler.md) 
-[![M-24 RoadWheel](images/m-24_roadwheel.png)](m-24_roadwheel.md) [![M-24 Roller](images/m-24_roller.png)](m-24_roller.md) [![M-24 Track](images/m-24_track.png)](m-24_track.md) 
-[![Medium Wheel 1(ST)](images/medium_wheel_1(st).png)](medium_wheel_1(st).md) [![H-40 Idler](images/h-40_idler.png)](h-40_idler.md) [![H-40 RoadWheel](images/h-40_roadwheel.png)](h-40_roadwheel.md) 
-[![H-40 Roller](images/h-40_roller.png)](h-40_roller.md) [![H-40 Track](images/h-40_track.png)](h-40_track.md) [![Heavy Wheel 1(Duel)](images/heavy_wheel_1(duel).png)](heavy_wheel_1(duel).md) 
-[![Heavy Wheel 2(ST)](images/heavy_wheel_2(st).png)](heavy_wheel_2(st).md) [![L-20 Idler](images/l-20_idler.png)](l-20_idler.md) [![L-20 RoadWheel](images/l-20_roadwheel.png)](l-20_roadwheel.md) 
-[![L-20 Roller](images/l-20_roller.png)](l-20_roller.md) [![L-20 Track](images/l-20_track.png)](l-20_track.md) [![Lite Wheel 2(ST)](images/lite_wheel_2(st).png)](lite_wheel_2(st).md) 
-[![M-44 Idler](images/m-44_idler.png)](m-44_idler.md) [![M-44 RoadWheel](images/m-44_roadwheel.png)](m-44_roadwheel.md) [![M-44 Roller](images/m-44_roller.png)](m-44_roller.md) 
-[![M-44 Track](images/m-44_track.png)](m-44_track.md) [![Medium Wheel 2(ST)](images/medium_wheel_2(st).png)](medium_wheel_2(st).md) [![Ion Hover](images/ion_hover.png)](ion_hover.md) 
+- [[images/stats/tonnage.png|alt=Tonnage]] **Tonnage**: 6000 kg
+- [[images/stats/rolling_friction.png|alt=Rolling Friction]] **Rolling Friction**: 4 kph
+
+### Configuration Options
+
+- **Torsion Bar Length**: Configurable via Slider
+- **Arm Config**: Configurable via Dropdown
+
+### Variants
+
+- **Sprocket** (ID: trk3a)
+- **Road-Wheels** (ID: trk3b)
+- **Tensioner** (ID: trk3c)
+- **Return-Roller** (ID: trk3d)
+- **T1-Wheels** (ID: trk1b)
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Lite Wheel 1(ST)
+
+[[images/lite_wheel_1(st).png|alt=Lite Wheel 1(ST) module icon]]
+
+### Description
+
+Puts torque to the ground. If the net weight on the wheel is greater than the tonnage, the wheel performance will suffer
+
+### Basic Stats
+
+- **Mass**: 200 tons
+- **Integrity**: 200
+- **Tier**: I
+- **CPU Usage**: 15 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 1
+
+### Detailed Stats
+
+- [[images/stats/max_tonnage.png|alt=Max Tonnage]] **Max Tonnage**: 4000 kg
+- [[images/stats/top_speed.png|alt=Top Speed]] **Top Speed**: 120 kph
+
+### Configuration Options
+
+- **Reverse**: Configurable via Toggle
+- **Relative Steer**: Configurable via Toggle
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Tier II Modules
+
+## H-30 Idler
+
+[[images/h-30_idler.png|alt=H-30 Idler module icon]]
+
+### Description
+
+To be used at the end of the track, doenst support weight, but can be used to climb obstacles.
+
+### Basic Stats
+
+- **Mass**: 150 tons
+- **Integrity**: 500
+- **Tier**: II
+- **CPU Usage**: 5 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/tonnage.png|alt=Tonnage]] **Tonnage**: 2000 kg
+- [[images/stats/rolling_friction.png|alt=Rolling Friction]] **Rolling Friction**: 2 kph
+
+### Configuration Options
+
+- **Track Tension**: Configurable via Slider
+
+### Variants
+
+- **Sprocket** (ID: trk3a)
+- **Road-Wheels** (ID: trk3b)
+- **Tensioner** (ID: trk3c)
+- **Return-Roller** (ID: trk3d)
+- **T1-Wheels** (ID: trk1b)
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## H-30 RoadWheel
+
+[[images/h-30_roadwheel.png|alt=H-30 RoadWheel module icon]]
+
+### Description
+
+Supports the weight of the vessel, Add more to support more weight.
+
+### Basic Stats
+
+- **Mass**: 300 tons
+- **Integrity**: 350
+- **Tier**: II
+- **CPU Usage**: 10 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/tonnage.png|alt=Tonnage]] **Tonnage**: 8000 kg
+- [[images/stats/rolling_friction.png|alt=Rolling Friction]] **Rolling Friction**: 3 kph
+
+### Variants
+
+- **Sprocket** (ID: trk3a)
+- **Road-Wheels** (ID: trk3b)
+- **Tensioner** (ID: trk3c)
+- **Return-Roller** (ID: trk3d)
+- **T1-Wheels** (ID: trk1b)
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## H-30 Roller
+
+[[images/h-30_roller.png|alt=H-30 Roller module icon]]
+
+### Description
+
+Simply supports track, useful for maintaining minimum gap distance
+
+### Basic Stats
+
+- **Mass**: 50 tons
+- **Integrity**: 150
+- **Tier**: II
+- **CPU Usage**: 2 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/rolling_friction.png|alt=Rolling Friction]] **Rolling Friction**: 1 kph
+
+### Variants
+
+- **Sprocket** (ID: trk3a)
+- **Road-Wheels** (ID: trk3b)
+- **Tensioner** (ID: trk3c)
+- **Return-Roller** (ID: trk3d)
+- **T1-Wheels** (ID: trk1b)
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## H-30 Track
+
+[[images/h-30_track.png|alt=H-30 Track module icon]]
+
+### Description
+
+Puts torque to the ground. If the net weight on the roadwheels is greater than the tonnage, the track performance will suffer
+
+### Basic Stats
+
+- **Mass**: 300 tons
+- **Integrity**: 500
+- **Tier**: II
+- **CPU Usage**: 10 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/tonnage.png|alt=Tonnage]] **Tonnage**: 2000 kg
+- [[images/stats/starting_speed.png|alt=Starting Speed]] **Starting Speed**: 50 kph
+
+### Configuration Options
+
+- **Reverse**: Configurable via Toggle
+- **Housing Rotation**: Configurable via Slider
+
+### Variants
+
+- **Sprocket** (ID: trk3a)
+- **Road-Wheels** (ID: trk3b)
+- **Tensioner** (ID: trk3c)
+- **Return-Roller** (ID: trk3d)
+- **T1-Wheels** (ID: trk1b)
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Heavy Wheel 1(ST)
+
+[[images/heavy_wheel_1(st).png|alt=Heavy Wheel 1(ST) module icon]]
+
+### Description
+
+Puts torque to the ground. If the net weight on the wheel is greater than the tonnage, the wheel performance will suffer
+
+### Basic Stats
+
+- **Mass**: 350 tons
+- **Integrity**: 200
+- **Tier**: II
+- **CPU Usage**: 15 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/max_tonnage.png|alt=Max Tonnage]] **Max Tonnage**: 8000 kg
+- [[images/stats/top_speed.png|alt=Top Speed]] **Top Speed**: 80 kph
+
+### Configuration Options
+
+- **Reverse**: Configurable via Toggle
+- **Relative Steer**: Configurable via Toggle
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## L-10 Idler
+
+[[images/l-10_idler.png|alt=L-10 Idler module icon]]
+
+### Description
+
+To be used at the end of the track, doenst support weight, but can be used to climb obstacles.
+
+### Basic Stats
+
+- **Mass**: 35 tons
+- **Integrity**: 250
+- **Tier**: II
+- **CPU Usage**: 5 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/tonnage.png|alt=Tonnage]] **Tonnage**: 1000 kg
+- [[images/stats/rolling_friction.png|alt=Rolling Friction]] **Rolling Friction**: 2 kph
+
+### Configuration Options
+
+- **Track Tension**: Configurable via Slider
+
+### Variants
+
+- **Sprocket** (ID: trk4a)
+- **Road-Wheel** (ID: trk4b)
+- **Tensioner** (ID: trk4c)
+- **Return-Roller** (ID: trk4d)
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## L-10 RoadWheel
+
+[[images/l-10_roadwheel.png|alt=L-10 RoadWheel module icon]]
+
+### Description
+
+Supports the weight of the vessel, Add more to support more weight.
+
+### Basic Stats
+
+- **Mass**: 75 tons
+- **Integrity**: 150
+- **Tier**: II
+- **CPU Usage**: 10 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/tonnage.png|alt=Tonnage]] **Tonnage**: 2000 kg
+- [[images/stats/rolling_friction.png|alt=Rolling Friction]] **Rolling Friction**: 2.5 kph
+
+### Configuration Options
+
+- **Strut Angle**: Configurable via Slider
+- **Arm Config**: Configurable via Dropdown
+
+### Variants
+
+- **Sprocket** (ID: trk4a)
+- **Road-Wheel** (ID: trk4b)
+- **Tensioner** (ID: trk4c)
+- **Return-Roller** (ID: trk4d)
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## L-10 Roller
+
+[[images/l-10_roller.png|alt=L-10 Roller module icon]]
+
+### Description
+
+Simply supports track, useful for maintaining minimum gap distance
+
+### Basic Stats
+
+- **Mass**: 10 tons
+- **Integrity**: 100
+- **Tier**: II
+- **CPU Usage**: 2 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/rolling_friction.png|alt=Rolling Friction]] **Rolling Friction**: 1 kph
+
+### Variants
+
+- **Sprocket** (ID: trk4a)
+- **Road-Wheel** (ID: trk4b)
+- **Tensioner** (ID: trk4c)
+- **Return-Roller** (ID: trk4d)
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## L-10 Track
+
+[[images/l-10_track.png|alt=L-10 Track module icon]]
+
+### Description
+
+Puts torque to the ground. If the net weight on the roadwheels is greater than the tonnage, the track performance will suffer
+
+### Basic Stats
+
+- **Mass**: 75 tons
+- **Integrity**: 250
+- **Tier**: II
+- **CPU Usage**: 10 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/tonnage.png|alt=Tonnage]] **Tonnage**: 1000 kg
+- [[images/stats/starting_speed.png|alt=Starting Speed]] **Starting Speed**: 100 kph
+
+### Configuration Options
+
+- **Reverse**: Configurable via Toggle
+- **Housing Rotation**: Configurable via Slider
+
+### Variants
+
+- **Sprocket** (ID: trk4a)
+- **Road-Wheel** (ID: trk4b)
+- **Tensioner** (ID: trk4c)
+- **Return-Roller** (ID: trk4d)
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## M-24 Idler
+
+[[images/m-24_idler.png|alt=M-24 Idler module icon]]
+
+### Description
+
+To be used at the end of the track, doenst support weight, but can be used to climb obstacles.
+
+### Basic Stats
+
+- **Mass**: 75 tons
+- **Integrity**: 350
+- **Tier**: II
+- **CPU Usage**: 5 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/tonnage.png|alt=Tonnage]] **Tonnage**: 1500 kg
+- [[images/stats/rolling_friction.png|alt=Rolling Friction]] **Rolling Friction**: 2 kph
+
+### Configuration Options
+
+- **Track Tension**: Configurable via Slider
+
+### Variants
+
+- **Sprocket** (ID: trk2a)
+- **Road-Wheel** (ID: trk2b)
+- **Tensioner** (ID: trk2c)
+- **Return-Roller** (ID: trk2d)
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## M-24 RoadWheel
+
+[[images/m-24_roadwheel.png|alt=M-24 RoadWheel module icon]]
+
+### Description
+
+Supports the weight of the vessel, Add more to support more weight.
+
+### Basic Stats
+
+- **Mass**: 200 tons
+- **Integrity**: 250
+- **Tier**: II
+- **CPU Usage**: 10 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/tonnage.png|alt=Tonnage]] **Tonnage**: 4250 kg
+- [[images/stats/rolling_friction.png|alt=Rolling Friction]] **Rolling Friction**: 3.5 kph
+
+### Configuration Options
+
+- **Torsion Bar Length**: Configurable via Slider
+- **Arm Config**: Configurable via Dropdown
+
+### Variants
+
+- **Sprocket** (ID: trk2a)
+- **Road-Wheel** (ID: trk2b)
+- **Tensioner** (ID: trk2c)
+- **Return-Roller** (ID: trk2d)
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## M-24 Roller
+
+[[images/m-24_roller.png|alt=M-24 Roller module icon]]
+
+### Description
+
+Simply supports track, useful for maintaining minimum gap distance
+
+### Basic Stats
+
+- **Mass**: 25 tons
+- **Integrity**: 150
+- **Tier**: II
+- **CPU Usage**: 2 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/rolling_friction.png|alt=Rolling Friction]] **Rolling Friction**: 1 kph
+
+### Variants
+
+- **Sprocket** (ID: trk2a)
+- **Road-Wheel** (ID: trk2b)
+- **Tensioner** (ID: trk2c)
+- **Return-Roller** (ID: trk2d)
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## M-24 Track
+
+[[images/m-24_track.png|alt=M-24 Track module icon]]
+
+### Description
+
+Puts torque to the ground. If the net weight on the roadwheels is greater than the tonnage, the track performance will suffer
+
+### Basic Stats
+
+- **Mass**: 200 tons
+- **Integrity**: 350
+- **Tier**: II
+- **CPU Usage**: 10 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/tonnage.png|alt=Tonnage]] **Tonnage**: 1500 kg
+- [[images/stats/starting_speed.png|alt=Starting Speed]] **Starting Speed**: 60 kph
+
+### Configuration Options
+
+- **Reverse**: Configurable via Toggle
+- **Housing Rotation**: Configurable via Slider
+
+### Variants
+
+- **Sprocket** (ID: trk2a)
+- **Road-Wheel** (ID: trk2b)
+- **Tensioner** (ID: trk2c)
+- **Return-Roller** (ID: trk2d)
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Medium Wheel 1(ST)
+
+[[images/medium_wheel_1(st).png|alt=Medium Wheel 1(ST) module icon]]
+
+### Description
+
+Puts torque to the ground. If the net weight on the wheel is greater than the tonnage, the wheel performance will suffer
+
+### Basic Stats
+
+- **Mass**: 300 tons
+- **Integrity**: 200
+- **Tier**: II
+- **CPU Usage**: 15 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 2
+
+### Detailed Stats
+
+- [[images/stats/max_tonnage.png|alt=Max Tonnage]] **Max Tonnage**: 6000 kg
+- [[images/stats/top_speed.png|alt=Top Speed]] **Top Speed**: 100 kph
+
+### Configuration Options
+
+- **Reverse**: Configurable via Toggle
+- **Relative Steer**: Configurable via Toggle
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Tier III Modules
+
+## H-40 Idler
+
+[[images/h-40_idler.png|alt=H-40 Idler module icon]]
+
+### Description
+
+To be used at the end of the track, doenst support weight, but can be used to climb obstacles.
+
+### Basic Stats
+
+- **Mass**: 200 tons
+- **Integrity**: 600
+- **Tier**: III
+- **CPU Usage**: 5 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/tonnage.png|alt=Tonnage]] **Tonnage**: 3000 kg
+- [[images/stats/rolling_friction.png|alt=Rolling Friction]] **Rolling Friction**: 2 kph
+
+### Configuration Options
+
+- **Track Tension**: Configurable via Slider
+
+### Variants
+
+- **Sprocket** (ID: trk7a)
+- **Road-Wheels** (ID: trk7b)
+- **Tensioner** (ID: trk7c)
+- **Return-Roller** (ID: trk7d)
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## H-40 RoadWheel
+
+[[images/h-40_roadwheel.png|alt=H-40 RoadWheel module icon]]
+
+### Description
+
+Supports the weight of the vessel, Add more to support more weight.
+
+### Basic Stats
+
+- **Mass**: 500 tons
+- **Integrity**: 450
+- **Tier**: III
+- **CPU Usage**: 10 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/tonnage.png|alt=Tonnage]] **Tonnage**: 10000 kg
+- [[images/stats/rolling_friction.png|alt=Rolling Friction]] **Rolling Friction**: 3 kph
+
+### Variants
+
+- **Sprocket** (ID: trk7a)
+- **Road-Wheels** (ID: trk7b)
+- **Tensioner** (ID: trk7c)
+- **Return-Roller** (ID: trk7d)
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## H-40 Roller
+
+[[images/h-40_roller.png|alt=H-40 Roller module icon]]
+
+### Description
+
+Simply supports track, useful for maintaining minimum gap distance
+
+### Basic Stats
+
+- **Mass**: 50 tons
+- **Integrity**: 200
+- **Tier**: III
+- **CPU Usage**: 2 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/rolling_friction.png|alt=Rolling Friction]] **Rolling Friction**: 1 kph
+
+### Variants
+
+- **Sprocket** (ID: trk7a)
+- **Road-Wheels** (ID: trk7b)
+- **Tensioner** (ID: trk7c)
+- **Return-Roller** (ID: trk7d)
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## H-40 Track
+
+[[images/h-40_track.png|alt=H-40 Track module icon]]
+
+### Description
+
+Puts torque to the ground. If the net weight on the roadwheels is greater than the tonnage, the track performance will suffer
+
+### Basic Stats
+
+- **Mass**: 500 tons
+- **Integrity**: 600
+- **Tier**: III
+- **CPU Usage**: 10 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/tonnage.png|alt=Tonnage]] **Tonnage**: 3000 kg
+- [[images/stats/starting_speed.png|alt=Starting Speed]] **Starting Speed**: 60 kph
+
+### Configuration Options
+
+- **Reverse**: Configurable via Toggle
+- **Housing Rotation**: Configurable via Slider
+
+### Variants
+
+- **Sprocket** (ID: trk7a)
+- **Road-Wheels** (ID: trk7b)
+- **Tensioner** (ID: trk7c)
+- **Return-Roller** (ID: trk7d)
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Heavy Wheel 1(Duel)
+
+[[images/heavy_wheel_1(duel).png|alt=Heavy Wheel 1(Duel) module icon]]
+
+### Description
+
+Puts torque to the ground. If the net weight on the wheel is greater than the tonnage, the wheel performance will suffer
+
+### Basic Stats
+
+- **Mass**: 375 tons
+- **Integrity**: 200
+- **Tier**: III
+- **CPU Usage**: 15 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 4
+
+### Detailed Stats
+
+- [[images/stats/max_tonnage.png|alt=Max Tonnage]] **Max Tonnage**: 12000 kg
+- [[images/stats/top_speed.png|alt=Top Speed]] **Top Speed**: 80 kph
+
+### Configuration Options
+
+- **Reverse**: Configurable via Toggle
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Heavy Wheel 2(ST)
+
+[[images/heavy_wheel_2(st).png|alt=Heavy Wheel 2(ST) module icon]]
+
+### Description
+
+Puts torque to the ground. If the net weight on the wheel is greater than the tonnage, the wheel performance will suffer
+
+### Basic Stats
+
+- **Mass**: 375 tons
+- **Integrity**: 200
+- **Tier**: III
+- **CPU Usage**: 15 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 7
+
+### Detailed Stats
+
+- [[images/stats/max_tonnage.png|alt=Max Tonnage]] **Max Tonnage**: 9500 kg
+- [[images/stats/top_speed.png|alt=Top Speed]] **Top Speed**: 80 kph
+
+### Configuration Options
+
+- **Reverse**: Configurable via Toggle
+- **Relative Steer**: Configurable via Toggle
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## L-20 Idler
+
+[[images/l-20_idler.png|alt=L-20 Idler module icon]]
+
+### Description
+
+To be used at the end of the track, doenst support weight, but can be used to climb obstacles.
+
+### Basic Stats
+
+- **Mass**: 50 tons
+- **Integrity**: 300
+- **Tier**: III
+- **CPU Usage**: 5 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/tonnage.png|alt=Tonnage]] **Tonnage**: 1500 kg
+- [[images/stats/rolling_friction.png|alt=Rolling Friction]] **Rolling Friction**: 2 kph
+
+### Configuration Options
+
+- **Track Tension**: Configurable via Slider
+
+### Variants
+
+- **Sprocket** (ID: trk5a)
+- **Road-Wheel** (ID: trk5b)
+- **Tensioner** (ID: trk5c)
+- **Return-Roller** (ID: trk5d)
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## L-20 RoadWheel
+
+[[images/l-20_roadwheel.png|alt=L-20 RoadWheel module icon]]
+
+### Description
+
+Supports the weight of the vessel, Add more to support more weight.
+
+### Basic Stats
+
+- **Mass**: 100 tons
+- **Integrity**: 200
+- **Tier**: III
+- **CPU Usage**: 10 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/tonnage.png|alt=Tonnage]] **Tonnage**: 3000 kg
+- [[images/stats/rolling_friction.png|alt=Rolling Friction]] **Rolling Friction**: 2.5 kph
+
+### Configuration Options
+
+- **Strut Angle**: Configurable via Slider
+- **Arm Config**: Configurable via Dropdown
+
+### Variants
+
+- **Sprocket** (ID: trk5a)
+- **Road-Wheel** (ID: trk5b)
+- **Tensioner** (ID: trk5c)
+- **Return-Roller** (ID: trk5d)
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## L-20 Roller
+
+[[images/l-20_roller.png|alt=L-20 Roller module icon]]
+
+### Description
+
+Simply supports track, useful for maintaining minimum gap distance
+
+### Basic Stats
+
+- **Mass**: 10 tons
+- **Integrity**: 150
+- **Tier**: III
+- **CPU Usage**: 2 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/rolling_friction.png|alt=Rolling Friction]] **Rolling Friction**: 1 kph
+
+### Variants
+
+- **Sprocket** (ID: trk5a)
+- **Road-Wheel** (ID: trk5b)
+- **Tensioner** (ID: trk5c)
+- **Return-Roller** (ID: trk5d)
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## L-20 Track
+
+[[images/l-20_track.png|alt=L-20 Track module icon]]
+
+### Description
+
+Puts torque to the ground. If the net weight on the roadwheels is greater than the tonnage, the track performance will suffer
+
+### Basic Stats
+
+- **Mass**: 100 tons
+- **Integrity**: 300
+- **Tier**: III
+- **CPU Usage**: 10 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/tonnage.png|alt=Tonnage]] **Tonnage**: 1500 kg
+- [[images/stats/starting_speed.png|alt=Starting Speed]] **Starting Speed**: 100 kph
+
+### Configuration Options
+
+- **Reverse**: Configurable via Toggle
+- **Housing Rotation**: Configurable via Slider
+
+### Variants
+
+- **Sprocket** (ID: trk5a)
+- **Road-Wheel** (ID: trk5b)
+- **Tensioner** (ID: trk5c)
+- **Return-Roller** (ID: trk5d)
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Lite Wheel 2(ST)
+
+[[images/lite_wheel_2(st).png|alt=Lite Wheel 2(ST) module icon]]
+
+### Description
+
+Puts torque to the ground. If the net weight on the wheel is greater than the tonnage, the wheel performance will suffer
+
+### Basic Stats
+
+- **Mass**: 250 tons
+- **Integrity**: 200
+- **Tier**: III
+- **CPU Usage**: 15 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 5
+
+### Detailed Stats
+
+- [[images/stats/max_tonnage.png|alt=Max Tonnage]] **Max Tonnage**: 6000 kg
+- [[images/stats/top_speed.png|alt=Top Speed]] **Top Speed**: 120 kph
+
+### Configuration Options
+
+- **Reverse**: Configurable via Toggle
+- **Relative Steer**: Configurable via Toggle
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## M-44 Idler
+
+[[images/m-44_idler.png|alt=M-44 Idler module icon]]
+
+### Description
+
+To be used at the end of the track, doenst support weight, but can be used to climb obstacles.
+
+### Basic Stats
+
+- **Mass**: 125 tons
+- **Integrity**: 400
+- **Tier**: III
+- **CPU Usage**: 5 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/tonnage.png|alt=Tonnage]] **Tonnage**: 2000 kg
+- [[images/stats/rolling_friction.png|alt=Rolling Friction]] **Rolling Friction**: 2 kph
+
+### Configuration Options
+
+- **Track Tension**: Configurable via Slider
+
+### Variants
+
+- **Sprocket** (ID: trk6a)
+- **Road-Wheel** (ID: trk6b)
+- **Tensioner** (ID: trk6c)
+- **Return-Roller** (ID: trk6d)
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## M-44 RoadWheel
+
+[[images/m-44_roadwheel.png|alt=M-44 RoadWheel module icon]]
+
+### Description
+
+Supports the weight of the vessel, Add more to support more weight.
+
+### Basic Stats
+
+- **Mass**: 300 tons
+- **Integrity**: 300
+- **Tier**: III
+- **CPU Usage**: 10 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/tonnage.png|alt=Tonnage]] **Tonnage**: 6250 kg
+- [[images/stats/rolling_friction.png|alt=Rolling Friction]] **Rolling Friction**: 3 kph
+
+### Configuration Options
+
+- **Torsion Bar Length**: Configurable via Slider
+- **Arm Config**: Configurable via Dropdown
+
+### Variants
+
+- **Sprocket** (ID: trk6a)
+- **Road-Wheel** (ID: trk6b)
+- **Tensioner** (ID: trk6c)
+- **Return-Roller** (ID: trk6d)
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## M-44 Roller
+
+[[images/m-44_roller.png|alt=M-44 Roller module icon]]
+
+### Description
+
+Simply supports track, useful for maintaining minimum gap distance
+
+### Basic Stats
+
+- **Mass**: 25 tons
+- **Integrity**: 200
+- **Tier**: III
+- **CPU Usage**: 2 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/rolling_friction.png|alt=Rolling Friction]] **Rolling Friction**: 1 kph
+
+### Variants
+
+- **Sprocket** (ID: trk2a)
+- **Road-Wheel** (ID: trk2b)
+- **Tensioner** (ID: trk2c)
+- **Return-Roller** (ID: trk2d)
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## M-44 Track
+
+[[images/m-44_track.png|alt=M-44 Track module icon]]
+
+### Description
+
+Puts torque to the ground. If the net weight on the roadwheels is greater than the tonnage, the track performance will suffer
+
+### Basic Stats
+
+- **Mass**: 300 tons
+- **Integrity**: 400
+- **Tier**: III
+- **CPU Usage**: 10 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 3
+
+### Detailed Stats
+
+- [[images/stats/tonnage.png|alt=Tonnage]] **Tonnage**: 2000 kg
+- [[images/stats/starting_speed.png|alt=Starting Speed]] **Starting Speed**: 80 kph
+
+### Configuration Options
+
+- **Reverse**: Configurable via Toggle
+- **Housing Rotation**: Configurable via Slider
+
+### Variants
+
+- **Sprocket** (ID: trk6a)
+- **Road-Wheel** (ID: trk6b)
+- **Tensioner** (ID: trk6c)
+- **Return-Roller** (ID: trk6d)
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Medium Wheel 2(ST)
+
+[[images/medium_wheel_2(st).png|alt=Medium Wheel 2(ST) module icon]]
+
+### Description
+
+Puts torque to the ground. If the net weight on the wheel is greater than the tonnage, the wheel performance will suffer
+
+### Basic Stats
+
+- **Mass**: 325 tons
+- **Integrity**: 200
+- **Tier**: III
+- **CPU Usage**: 15 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 6
+
+### Detailed Stats
+
+- [[images/stats/max_tonnage.png|alt=Max Tonnage]] **Max Tonnage**: 7500 kg
+- [[images/stats/top_speed.png|alt=Top Speed]] **Top Speed**: 100 kph
+
+### Configuration Options
+
+- **Reverse**: Configurable via Toggle
+- **Relative Steer**: Configurable via Toggle
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
+## Tier V Modules
+
+## Ion Hover
+
+[[images/ion_hover.png|alt=Ion Hover module icon]]
+
+### Description
+
+_No description available_
+
+### Basic Stats
+
+- **Mass**: 500 tons
+- **Integrity**: 0
+- **Tier**: V
+- **CPU Usage**: 20 (structure)
+- **Tech Level**: 5
+- **Unlock Level**: 17
+
+### Detailed Stats
+
+- ****: 
+
+### Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1
+
+---
+
