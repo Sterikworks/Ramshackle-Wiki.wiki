@@ -38,7 +38,7 @@
 * **[[paint]]**
 * **[[structure]]**
 * **[[traction]]**
-* **[[utility]]**
+* **[[utillity]]**
 
 ## **Development**
 * **[[Contribution Guide]]**
