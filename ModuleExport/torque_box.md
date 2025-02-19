@@ -1,0 +1,31 @@
+# Torque Box
+
+![Torque Box](images/torque_box.png)
+
+## Description
+
+Connects large spans between drive components. Can be structural
+
+## Basic Stats
+
+- **Part Type**: DriveTrain
+- **Mass**: 200 tons
+- **Integrity**: 200
+- **Tier**: C
+- **CPU Usage**: 1 (structure)
+- **Tech Level**: 2
+
+## Detailed Stats
+
+- **Torque Limit**: Torque Limit: 100000N-m
+
+## Configuration Options
+
+- **Length**: Configurable via Slider
+
+## Building Information
+
+- **Default Snap Point**: DriveTrain
+- **Can be Mirrored**: Yes
+- **Structural**: Yes - this module affects the vessel's structural integrity
+- **Building Group**: 1

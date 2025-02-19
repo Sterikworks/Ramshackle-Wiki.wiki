@@ -1,0 +1,24 @@
+# Winch-1
+
+![Winch-1](images/winch-1.png)
+
+## Description
+
+_No description available_
+
+## Basic Stats
+
+- **Part Type**: Utillity
+- **Mass**: 20 tons
+- **Integrity**: 0
+- **Tier**: I
+- **CPU Usage**: 1 (module)
+- **Tech Level**: 17
+- **Unlock Level**: 3
+
+## Detailed Stats
+
+
+## Building Information
+
+- **Building Group**: 1
