@@ -23,7 +23,7 @@ WIP
 
 ## Detailed Stats
 
-- [[images/stats/acquisition_speed.png|alt=Acquisition Speed icon]] **Acquisition Speed**: Acquisition Speed: 10vt/s
+- [[images/stats/acquisition_speed.png|alt=Acquisition Speed]] **Acquisition Speed**: Acquisition Speed: 10vt/s
 
 ---
 

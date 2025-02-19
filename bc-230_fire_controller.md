@@ -22,7 +22,7 @@ Connects to a Remote-Sight and enables its laser rangefinder.  Auto applies supe
 
 ## Detailed Stats
 
-- [[images/stats/plotting_time.png|alt=Plotting Time icon]] **Plotting Time**: Plotting Time: 1000ms
+- [[images/stats/plotting_time.png|alt=Plotting Time]] **Plotting Time**: Plotting Time: 1000ms
 
 ---
 

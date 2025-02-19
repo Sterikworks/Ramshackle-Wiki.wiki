@@ -22,8 +22,8 @@ What a dude to help out with moving stuff. Fear not!
 
 ## Detailed Stats
 
-- [[images/stats/capacity.png|alt=Capacity icon]] **Capacity**: N/A
-- [[images/stats/crew_focus.png|alt=Crew Focus icon]] **Crew Focus**: Crew Focus: 
+- [[images/stats/capacity.png|alt=Capacity]] **Capacity**: N/A
+- [[images/stats/crew_focus.png|alt=Crew Focus]] **Crew Focus**: Crew Focus: 
 
 ---
 

@@ -21,7 +21,7 @@ The base of a turret, will pivot to point towards the mouse aim
 
 ## Detailed Stats
 
-- [[images/stats/mass_limit.png|alt=Mass Limit icon]] **Mass Limit**: Mass Limit: 40000 kg
+- [[images/stats/mass_limit.png|alt=Mass Limit]] **Mass Limit**: Mass Limit: 40000 kg
 
 ---
 

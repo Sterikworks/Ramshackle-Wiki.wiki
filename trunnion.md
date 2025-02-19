@@ -21,7 +21,7 @@ Need to aim the cannon up & down? Fear not! Attatch your weapons, mantels, heck 
 
 ## Detailed Stats
 
-- [[images/stats/mass_limit.png|alt=Mass Limit icon]] **Mass Limit**: Mass Limit: 20000 kg
+- [[images/stats/mass_limit.png|alt=Mass Limit]] **Mass Limit**: Mass Limit: 20000 kg
 
 ---
 

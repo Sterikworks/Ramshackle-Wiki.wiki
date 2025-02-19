@@ -21,8 +21,8 @@ Need to aim the cannon up & down? Fear not! Attatch your weapons, mantels, heck 
 
 ## Detailed Stats
 
-- [[images/stats/capacity.png|alt=Capacity icon]] **Capacity**: Capacity: 3000 kg
-- [[images/stats/crew_focus.png|alt=Crew Focus icon]] **Crew Focus**: Crew Focus: 
+- [[images/stats/capacity.png|alt=Capacity]] **Capacity**: Capacity: 3000 kg
+- [[images/stats/crew_focus.png|alt=Crew Focus]] **Crew Focus**: Crew Focus: 
 
 ---
 

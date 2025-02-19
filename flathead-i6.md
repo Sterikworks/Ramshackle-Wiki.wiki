@@ -23,9 +23,9 @@ Supplies Torque to a drivetrain. Can be paired together.
 
 ## Detailed Stats
 
-- [[images/stats/horse_power.png|alt=Horse Power icon]] **Horse Power**: Horse Power: 169
-- [[images/stats/peak_power.png|alt=Peak Power icon]] **Peak Power**: Peak Power: 1370 rpm
-- [[images/stats/torque.png|alt=Torque icon]] **Torque**: Torque: 6800 N-m
+- [[images/stats/horse_power.png|alt=Horse Power]] **Horse Power**: Horse Power: 169
+- [[images/stats/peak_power.png|alt=Peak Power]] **Peak Power**: Peak Power: 1370 rpm
+- [[images/stats/torque.png|alt=Torque]] **Torque**: Torque: 6800 N-m
 
 ---
 

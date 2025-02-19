@@ -22,9 +22,9 @@ Uses electrical energy to supply torque to a drivetrain.  These can produce good
 
 ## Detailed Stats
 
-- [[images/stats/horse_power.png|alt=Horse Power icon]] **Horse Power**: Horse Power: 245
-- [[images/stats/peak_power.png|alt=Peak Power icon]] **Peak Power**: Peak Power: 3400 rpm
-- [[images/stats/torque.png|alt=Torque icon]] **Torque**: Torque: 9000 N-m
+- [[images/stats/horse_power.png|alt=Horse Power]] **Horse Power**: Horse Power: 245
+- [[images/stats/peak_power.png|alt=Peak Power]] **Peak Power**: Peak Power: 3400 rpm
+- [[images/stats/torque.png|alt=Torque]] **Torque**: Torque: 9000 N-m
 
 ---
 

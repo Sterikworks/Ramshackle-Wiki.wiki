@@ -21,7 +21,7 @@ Connects large spans between drive components. Can be structural
 
 ## Detailed Stats
 
-- [[images/stats/torque_limit.png|alt=Torque Limit icon]] **Torque Limit**: Torque Limit: 100000N-m
+- [[images/stats/torque_limit.png|alt=Torque Limit]] **Torque Limit**: Torque Limit: 100000N-m
 
 ---
 

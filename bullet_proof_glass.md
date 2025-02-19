@@ -22,7 +22,7 @@
 
 ## Detailed Stats
 
-- [[images/stats/adjustable_thickness.png|alt=Adjustable Thickness icon]] **Adjustable Thickness**: Adjustable Thickness
+- [[images/stats/adjustable_thickness.png|alt=Adjustable Thickness]] **Adjustable Thickness**: Adjustable Thickness
 
 ---
 

@@ -22,8 +22,8 @@ A simple rotating mount, will pivot to point towards the mouse aim
 
 ## Detailed Stats
 
-- [[images/stats/capacity.png|alt=Capacity icon]] **Capacity**: Capacity: 3000 kg
-- [[images/stats/crew_focus.png|alt=Crew Focus icon]] **Crew Focus**: Crew Focus: 
+- [[images/stats/capacity.png|alt=Capacity]] **Capacity**: Capacity: 3000 kg
+- [[images/stats/crew_focus.png|alt=Crew Focus]] **Crew Focus**: Crew Focus: 
 
 ---
 

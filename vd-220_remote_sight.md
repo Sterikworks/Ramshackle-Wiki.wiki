@@ -23,8 +23,8 @@ Allows for zoom camera from location of sight. Includes laser rangefinder.
 ## Detailed Stats
 
 - **Zoom: 5x**: Zoom: 5x
-- [[images/stats/acquisition_speed.png|alt=Acquisition Speed icon]] **Acquisition Speed**: Acquisition Speed: 15vt/s
-- [[images/stats/lase_time.png|alt=Lase Time icon]] **Lase Time**: Lase Time: 1000ms
+- [[images/stats/acquisition_speed.png|alt=Acquisition Speed]] **Acquisition Speed**: Acquisition Speed: 15vt/s
+- [[images/stats/lase_time.png|alt=Lase Time]] **Lase Time**: Lase Time: 1000ms
 
 ---
 

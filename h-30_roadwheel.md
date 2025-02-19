@@ -22,8 +22,8 @@ Supports the weight of the vessel, Add more to support more weight.
 
 ## Detailed Stats
 
-- [[images/stats/tonnage.png|alt=Tonnage icon]] **Tonnage**: Tonnage: 8000 kg
-- [[images/stats/rolling_friction.png|alt=Rolling Friction icon]] **Rolling Friction**: Rolling Friction: 3 kph
+- [[images/stats/tonnage.png|alt=Tonnage]] **Tonnage**: Tonnage: 8000 kg
+- [[images/stats/rolling_friction.png|alt=Rolling Friction]] **Rolling Friction**: Rolling Friction: 3 kph
 
 ---
 

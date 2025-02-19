@@ -22,7 +22,7 @@ Converts drivetrain torque into electrical energy. Energy output proportional to
 
 ## Detailed Stats
 
-- [[images/stats/efficiency.png|alt=Efficiency icon]] **Efficiency**: Efficiency: 95%
+- [[images/stats/efficiency.png|alt=Efficiency]] **Efficiency**: Efficiency: 95%
 
 ---
 

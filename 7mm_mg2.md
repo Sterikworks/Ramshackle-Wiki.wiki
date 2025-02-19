@@ -22,12 +22,12 @@ _No description available_
 
 ## Detailed Stats
 
-- [[images/stats/damage.png|alt=Damage icon]] **Damage**: N/A
-- [[images/stats/velocity.png|alt=Velocity icon]] **Velocity**: N/A
-- [[images/stats/penatration.png|alt=Penatration icon]] **Penatration**: N/A
-- [[images/stats/reload.png|alt=Reload icon]] **Reload**: Reload: 6 sec.
-- [[images/stats/rof.png|alt=RoF icon]] **RoF**: RoF: 0.12 sec.
-- [[images/stats/crew_focus.png|alt=Crew Focus icon]] **Crew Focus**: Crew Focus: 
+- [[images/stats/damage.png|alt=Damage]] **Damage**: N/A
+- [[images/stats/velocity.png|alt=Velocity]] **Velocity**: N/A
+- [[images/stats/penatration.png|alt=Penatration]] **Penatration**: N/A
+- [[images/stats/reload.png|alt=Reload]] **Reload**: Reload: 6 sec.
+- [[images/stats/rof.png|alt=RoF]] **RoF**: RoF: 0.12 sec.
+- [[images/stats/crew_focus.png|alt=Crew Focus]] **Crew Focus**: Crew Focus: 
 
 ---
 

@@ -22,7 +22,7 @@ Simply supports track, useful for maintaining minimum gap distance
 
 ## Detailed Stats
 
-- [[images/stats/rolling_friction.png|alt=Rolling Friction icon]] **Rolling Friction**: Rolling Friction: 1 kph
+- [[images/stats/rolling_friction.png|alt=Rolling Friction]] **Rolling Friction**: Rolling Friction: 1 kph
 
 ---
 
