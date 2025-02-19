@@ -31,5 +31,14 @@
 ## **Other Links**
 * **[Discord](https://discord.gg/4QZBNdcsnT)**
 
+## **Modules**
+* **[[decor]]**
+* **[[drivetrain]]**
+* **[[firepower]]**
+* **[[paint]]**
+* **[[structure]]**
+* **[[traction]]**
+* **[[utility]]**
+
 ## **Development**
 * **[[Contribution Guide]]**
