@@ -10,7 +10,7 @@
   - [H-Transfer](#h-transfer)
   - [I-Transfer](#i-transfer)
   - [L-Transfer](#l-transfer)
-  - [L-Transfer (Light)](#l-transfer-(light))
+  - [L-Transfer (Light)](#l-transfer-light)
   - [L-Transfer (Micro)](#l-transfer-(micro))
   - [Pass Through](#pass-through)
   - [Plus-Transfer](#plus-transfer)
