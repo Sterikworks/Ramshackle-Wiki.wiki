@@ -28,9 +28,6 @@
 ### [Advanced]
 * **[[Custom Vessel Controls]]**
 * **[[Damage Analyzer]]**
-## **Other Links**
-* **[Discord](https://discord.gg/4QZBNdcsnT)**
-
 ## **Modules**
 * **[[decor]]**
 * **[[drivetrain]]**
@@ -41,6 +38,8 @@
 * **[[sunset]]**
 * **[[traction]]**
 * **[[utillity]]**
+## **Other Links**
+* **[Discord](https://discord.gg/4QZBNdcsnT)**
 
 ## **Development**
 * **[[Contribution Guide]]**
