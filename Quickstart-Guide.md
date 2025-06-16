@@ -16,7 +16,8 @@
 - Hit Start!
 
 # Deploying Into Battle
-
+- 'Save All' Garage slots
+![image](https://github.com/user-attachments/assets/45f598e9-068b-4543-9344-1d10a687347c)
 - Select one of the starter vessels on the bottom of screen
 - You can test it by hitting 'Test Drive'
 - When you are ready select 'Deploy' on top of screen
