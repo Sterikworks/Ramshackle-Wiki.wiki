@@ -16,7 +16,7 @@
 - There you should find a start_ramshackle-server.bat
 - Run it and the server will start in a console window, It will use the last Scenario you loaded into
 
-![image](https://github.com/Sterikworks/Ramshackle-Wiki/assets/9995919/2a7741d7-21d2-412a-8477-1d2ec7bdaf71)
+<img width="272" height="270" alt="image" src="https://github.com/user-attachments/assets/3a7b8122-a187-4429-b5b7-71b8d49f3456" />
 
 # Connecting
 - Refresh the Multiplayer Server List in-game
@@ -28,7 +28,7 @@
 
 # Relaunching
 - Just make sure that your server Scenario was the last single player Scenario loaded in-game
-- And relaunch the start_lobby.bat
+- And relaunch the start_ramshackle-server.bat
 
 # Adding Custom AI vessels
 - Navigate to the game install directory
