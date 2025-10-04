@@ -13,7 +13,7 @@
 - Lastly launch into the world as if it was single player
 - Then Exit the game
 - Navigate to the game install directory
-- There you should find a start_lobby.bat
+- There you should find a start_ramshackle-server.bat
 - Run it and the server will start in a console window, It will use the last Scenario you loaded into
 
 ![image](https://github.com/Sterikworks/Ramshackle-Wiki/assets/9995919/2a7741d7-21d2-412a-8477-1d2ec7bdaf71)
