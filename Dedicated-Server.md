@@ -1,6 +1,9 @@
 # Ports to Forward
 - TCP/UDP 5000-5010
 
+# Important Folders
+- Scenario Folder: `%APPDATA%/LocalLow/Mountainous Development/REMProject/Scenarios`
+
 # First Time Setup
 - Launch game normally
 - Create a new Scenario for your server
