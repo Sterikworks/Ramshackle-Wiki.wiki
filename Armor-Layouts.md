@@ -57,22 +57,33 @@ Armor serves several overlapping functions:
 - **MDF (wood plate)** — weak but cheap, sometimes used for cheap layering.  
 - **Concrete** — heavy and brittle; situational protection.
 
-### 7. Angling
+<img width="338" height="616" alt="image" src="https://github.com/user-attachments/assets/1ee9443b-2855-41dc-8c6b-1ab6a45428e4" />
+
+### 7. Armor Classes
+- Each armor part has an **Armor Class**: **None, Light, Medium, Heavy**.  
+- Higher armor classes reduce the integrity damage a module takes.  
+- Each weapon has an **Armor Damage** rating.  
+- If the weapon's Armor Damage is **at or above the module's armor class**, it deals full damage.  
+- For each step below the module’s armor class, damage is mitigated by **30% per step**.  
+- **Note:** This affects direct integrity damage only and does **not** reduce raw penetration distance.
+
+### 8. Angling
 - Sloped or angled plates increase effective thickness against incoming projectiles.  
 - Extreme slopes can deflect shots entirely, depending on weapon type.  
 - Flat, perpendicular armor is easier to penetrate.  
 - Angling can also help cover weak points such as seams or joints.
 
-<img width="502" height="300" alt="image" src="https://github.com/user-attachments/assets/438cc3b0-c0a9-481b-8ac1-1dff385f9a00" />
+<img width="787" height="304" alt="image" src="https://github.com/user-attachments/assets/99f9ab17-ef40-4af2-b9ec-8c3e2a7e54a9" />
 
-### 8. Spaced Armor
+
+### 9. Spaced Armor
 - Gaps between outer and inner plates reduce the damage taken by inner modules.  
 - Works best against high-velocity weapons; less effective against explosives.  
 - Can be combined with angling to protect critical modules more efficiently.
 
-<img width="2228" height="374" alt="image" src="https://github.com/user-attachments/assets/20b0753f-74c9-44ba-a934-6b7b810a6db3" />
+<img width="502" height="300" alt="image" src="https://github.com/user-attachments/assets/438cc3b0-c0a9-481b-8ac1-1dff385f9a00" />
 
-### 9. ERA (Explosive Reactive Armor)
+### 10. ERA (Explosive Reactive Armor)
 ERA modules provide extra protection against specific projectile types.  
 
 - **Kontakt-1** — older ERA, effective mainly against **HEAT/HE** attacks.  
@@ -91,6 +102,11 @@ ERA modules provide extra protection against specific projectile types.
 - **Layered / Spaced Design** — two or more thinner layers with space in between to reduce penetration.  
 - **Sloped Hulls** — angled plates on multiple faces to maximize deflection.  
 - **ERA-Augmented** — integrate Kontakt-1 or Kontakt-5 modules over critical areas.
+
+<img width="1142" height="483" alt="image" src="https://github.com/user-attachments/assets/6dfbce9a-69d5-4ca2-9da3-c11b5a7b048c" />
+
+<img width="1098" height="424" alt="image" src="https://github.com/user-attachments/assets/40cb15f3-46c3-4393-b405-94a452d70a16" />
+
 
 ---
 
