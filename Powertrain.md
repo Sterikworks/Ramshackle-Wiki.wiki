@@ -113,11 +113,9 @@ Hybrid powertrains in *Ramshackle* use a fuel engine to generate electricity via
 
 ## See Also
 
-- Crew  
-- Transmissions  
-- Driveshafts  
-- Fuel Systems  
-- Electric Motors  
+- Crew   
+- Armour
+- Tracks 
 - LP Management
 
 ---
