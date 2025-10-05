@@ -64,7 +64,7 @@ Armor serves several overlapping functions:
 - Higher armor classes reduce the integrity damage a module takes.  
 - Each weapon has an **Armor Damage** rating.  
 - If the weapon's Armor Damage is **at or above the module's armor class**, it deals full damage.  
-- For each step below the module’s armor class, damage is mitigated by **30% per step**.  
+- For each step below the module’s armor class, damage is mitigated by **15% per step**.  
 - **Note:** This affects direct integrity damage only and does **not** reduce raw penetration distance.
 
 ### 8. Angling
