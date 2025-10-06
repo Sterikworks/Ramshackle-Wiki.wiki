@@ -2,6 +2,8 @@
 
 Paint in *Ramshackle* is a purely cosmetic system that allows you to customize the appearance of your vehicles. It does not affect performance, armor, or combat efficiency, but it is useful for personalizing builds, identifying teams, and distinguishing vehicles on the battlefield.
 
+<img width="1949" height="1070" alt="image" src="https://github.com/user-attachments/assets/70a27d3b-e6d1-40e5-8484-e06384cadc95" />
+
 ---
 
 ## Purpose of Paint
@@ -72,4 +74,4 @@ Paint in *Ramshackle* is a purely cosmetic system that allows you to customize t
 
 ---
 
-**Last updated for v0.72.1 by Elon**
+**Last updated for v0.72.3 by Elon**
