@@ -11,6 +11,10 @@ By default, they operate automatically but have limitations in **weight support*
 - Control aiming precision and speed of vertical adjustments.  
 - Work in conjunction with horizontal drives and stabilization systems for fully controlled weapon operation.
 
+<img width="1075" height="945" alt="image" src="https://github.com/user-attachments/assets/9fe61a2b-214d-437c-9c7b-2834d99e4998" />
+
+<img width="1285" height="748" alt="image" src="https://github.com/user-attachments/assets/e488661d-3f68-42d1-b4aa-d094a854953e" />
+
 ---
 
 ## Drive Types and Enhancements
@@ -25,6 +29,8 @@ By default, they operate automatically but have limitations in **weight support*
   - Improved accuracy under load.  
 - Ideal for manually assisted turrets or heavy weapons that exceed natural movement capacity.
 
+<img width="453" height="438" alt="image" src="https://github.com/user-attachments/assets/b38b9a3b-42c9-4c80-94b3-16ab23e78d6d" />
+
 ### 2. Electric Motors
 - Electrically powered motors provide consistent force and control for elevation.  
 - Compatible with motors up to **24-pole**.  
@@ -33,6 +39,8 @@ By default, they operate automatically but have limitations in **weight support*
   - Two **12-pole motors** (225 LP each) are recommended for full horizontal + vertical stabilization.  
 - **LP Cost:** High; motors do not consume Crew Focus.  
 - Recommended investment in vertical stabilization for **Tier 4 (4000 LP bracket) or higher** builds to ensure control and accuracy under heavy recoil.
+
+<img width="1338" height="971" alt="image" src="https://github.com/user-attachments/assets/89b58033-c5f8-4556-9a7e-dc7a06de8543" />
 
 ---
 
