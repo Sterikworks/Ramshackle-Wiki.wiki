@@ -22,6 +22,8 @@ Optics are the sensors and sighting systems that feed target information into th
 - Optics types range from simple periscope sights to remote optics, thermal scopes, and advanced sensor suites (including laser rangefinders).  
 - To assign a Ballistic Computer you must select both an **Optic** and the **main gun** (primary weapon) the computer will control.
 
+<img width="755" height="282" alt="image" src="https://github.com/user-attachments/assets/83bbe976-da64-492c-bb85-3ec78f4e4995" />
+
 ---
 
 ## Key Properties
@@ -39,10 +41,14 @@ Optics are the sensors and sighting systems that feed target information into th
 - They are generally **worth the investment for Tier 4 (4000 LP bracket) vehicles and above**.  
 - Balance LP investment between the computer, optics, stabilization, and protection.
 
+<img width="1652" height="281" alt="image" src="https://github.com/user-attachments/assets/aa6e761e-016c-49b7-bdcc-89743e238b06" />
+
 ### 4. Weapon Support & Grouping
 - A single Ballistic Computer supports **one main weapon** as its primary target weapon.  
 - You **can group additional weapons** to fire using the same computed solution, but the computer’s native support is limited to one main gun.  
 - Overloading a single computer with too many grouped weapons will reduce effectiveness.
+
+<img width="807" height="516" alt="image" src="https://github.com/user-attachments/assets/35a0418d-be05-44ac-ba47-e53bbcf63cca" />
 
 ### 5. Integration
 - Ballistic Computers integrate with:  
