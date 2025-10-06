@@ -4,6 +4,8 @@ Crew in *Ramshackle* are robotic in appearance but serve as your vehicle’s ope
 They are essential for running complex systems, manning guns, operating transmissions, and maintaining the vehicle’s overall functionality.  
 Even though they look like machines, they perform the same roles as human crew in traditional vehicle simulations.
 
+<img width="621" height="823" alt="image" src="https://github.com/user-attachments/assets/55f8b7cc-6def-42b9-b7c6-93fa6b614138" />
+
 ---
 
 ## Purpose of Crew
@@ -35,6 +37,8 @@ Balancing crew count, placement, and LP cost ensures optimal system efficiency.
   - **Sitting** — compact, ideal for cockpits, turrets, or tight interiors.  
 - Leg angle can be adjusted for finer control over fit and posture.
 
+<img width="297" height="160" alt="image" src="https://github.com/user-attachments/assets/61556970-b7f5-4212-a096-434aede32736" />
+
 ### 2. LP Cost
 - Each crew member consumes **100 LP**, representing their operational and control load.  
 - LP is limited, so every crew member reduces the energy available for armor, mobility, or weapons.
@@ -52,6 +56,8 @@ Balancing crew count, placement, and LP cost ensures optimal system efficiency.
 - Obstructed or awkward placement reduces output.  
 - Proper ergonomic design improves reload speed, response, and focus retention.
 
+<img width="418" height="176" alt="image" src="https://github.com/user-attachments/assets/7cb45693-98ef-4bf3-a6c0-557a45788ea8" />
+
 ### 5. Workload Modifier
 - Each crew member has limited multitasking capacity.  
 - Assigning too many systems to one operator reduces efficiency across all.  
@@ -63,6 +69,8 @@ Balancing crew count, placement, and LP cost ensures optimal system efficiency.
   - **Blue** — best efficiency; close and well-positioned, providing maximum focus.  
   - Colors between red and blue indicate intermediate efficiency.  
 - Use this visual guide to optimize placement and ergonomics.
+
+<img width="1568" height="929" alt="image" src="https://github.com/user-attachments/assets/a231d6f4-a2c1-4577-b13f-948af54a86da" />
 
 ---
 
@@ -116,4 +124,4 @@ Balancing crew count, placement, and LP cost ensures optimal system efficiency.
 
 ---
 
-**Last updated for v0.72.1 by Elon**### 
+**Last updated for v0.72.3 by Elon**### 
