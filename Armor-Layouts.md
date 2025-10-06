@@ -144,4 +144,4 @@ Watch this Armor Layout / Combat Guide (on YouTube) as supplementary material. I
 
 ---
 
-**Last updated for v0.72.1 by Elon**
+**Last updated for v0.72.3 by sterik**
