@@ -25,6 +25,7 @@
 * **[[Weapon Grouping]]**
 * **[[Advanced Weapons]]**
 * **[[Armor Layouts]]**
+* **[[LP Management]]**
 ### [Advanced]
 * **[[Custom Vessel Controls]]**
 * **[[Damage Analyzer]]**
