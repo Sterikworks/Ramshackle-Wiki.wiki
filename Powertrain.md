@@ -79,8 +79,11 @@ Hybrid powertrains in *Ramshackle* use a fuel engine to generate electricity via
 2. Install **fuel tanks** nearby but protected.  
 3. Connect **driveshafts** from engine to transmission or motor (if not hybrid).  
 4. Add **transmissions** if using mechanical drive.  
-5. Install **alternators** to feed electric motors in hybrid setups.  
+5. Install **alternators** to feed electric motors in hybrid setups.  (optional, only do this if you have modules that run on energy)
 6. Include a **flame extinguisher** in the engine area for safety.
+
+<img width="906" height="854" alt="image" src="https://github.com/user-attachments/assets/f8ea34df-6228-4de2-bc8d-73acc2679ca1" />
+
 
 ---
 
