@@ -27,6 +27,7 @@
 * **[[Armor Layouts]]**
 * **[[LP Management]]**
 ### [Advanced]
+* **[[FIRE & FIREFIGHTING]**
 * **[[Custom Vessel Controls]]**
 * **[[Damage Analyzer]]**
 ## **Modules**
